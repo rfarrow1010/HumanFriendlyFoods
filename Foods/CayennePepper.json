@@ -1,0 +1,184 @@
+{
+    "name": "Cayenne pepper",
+    "nutrients": [
+        {
+            "name": "calories",
+            "unit": "kcal",
+            "amountPer100g": 318.0
+        },
+        {
+            "name": "water",
+            "unit": "g",
+            "amountPer100g": 8.05
+        },
+        {
+            "name": "protein",
+            "unit": "g",
+            "amountPer100g": 12.01
+        },
+        {
+            "name": "fat",
+            "unit": "g",
+            "amountPer100g": 17.27
+        },
+        {
+            "name": "carbohydrates",
+            "unit": "g",
+            "amountPer100g": 56.63
+        },
+        {
+            "name": "fiber",
+            "unit": "g",
+            "amountPer100g": 27.2
+        },
+        {
+            "name": "sugar",
+            "unit": "g",
+            "amountPer100g": 10.34
+        },
+        {
+            "name": "calcium",
+            "unit": "mg",
+            "amountPer100g": 148.0
+        },
+        {
+            "name": "iron",
+            "unit": "mg",
+            "amountPer100g": 7.8
+        },
+        {
+            "name": "magnesium",
+            "unit": "mg",
+            "amountPer100g": 152.0
+        },
+        {
+            "name": "phosphorus",
+            "unit": "mg",
+            "amountPer100g": 293.0
+        },
+        {
+            "name": "potassium",
+            "unit": "mg",
+            "amountPer100g": 2014.0
+        },
+        {
+            "name": "sodium",
+            "unit": "mg",
+            "amountPer100g": 30.0
+        },
+        {
+            "name": "zinc",
+            "unit": "mg",
+            "amountPer100g": 2.48
+        },
+        {
+            "name": "copper",
+            "unit": "mg",
+            "amountPer100g": 0.373
+        },
+        {
+            "name": "selenium",
+            "unit": "µg",
+            "amountPer100g": 8.8
+        },
+        {
+            "name": "vitaminC",
+            "unit": "mg",
+            "amountPer100g": 76.4
+        },
+        {
+            "name": "thiamin",
+            "unit": "mg",
+            "amountPer100g": 0.328
+        },
+        {
+            "name": "riboflavin",
+            "unit": "mg",
+            "amountPer100g": 0.919
+        },
+        {
+            "name": "niacin",
+            "unit": "mg",
+            "amountPer100g": 8.701
+        },
+        {
+            "name": "vitaminB6",
+            "unit": "mg",
+            "amountPer100g": 2.45
+        },
+        {
+            "name": "folate",
+            "unit": "µg",
+            "amountPer100g": 106.0
+        },
+        {
+            "name": "choline",
+            "unit": "mg",
+            "amountPer100g": 51.5
+        },
+        {
+            "name": "vitaminB12",
+            "unit": "µg",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "vitaminA",
+            "unit": "µg",
+            "amountPer100g": 2081.0
+        },
+        {
+            "name": "vitaminE",
+            "unit": "mg",
+            "amountPer100g": 29.83
+        },
+        {
+            "name": "vitaminD",
+            "unit": "µg",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "vitaminK",
+            "unit": "µg",
+            "amountPer100g": 80.3
+        },
+        {
+            "name": "saturatedFat",
+            "unit": "g",
+            "amountPer100g": 3.26
+        }
+    ],
+    "unitOptions": [
+        {
+            "unitFullName": "gram",
+            "unitAbbreviation": "g",
+            "portionInGrams": 1.0
+        },
+        {
+            "unitFullName": "tsp",
+            "unitAbbreviation": "",
+            "portionInGrams": 1.8
+        },
+        {
+            "unitFullName": "tbsp",
+            "unitAbbreviation": "",
+            "portionInGrams": 5.3
+        }
+    ],
+    "attributes": [
+        "vegetarian",
+        "vegan",
+        "glutenFree",
+        "lactoseIntolerant",
+        "nutFree",
+        "soyFree",
+        "eggFree",
+        "halal",
+        "kosher"
+    ],
+    "annotations": [
+        "srLegacy"
+    ],
+    "sources": [
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-21). Spices, pepper, red or cayenne via SR Legacy. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/170932"
+    ]
+}

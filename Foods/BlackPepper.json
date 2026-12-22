@@ -1,0 +1,209 @@
+{
+    "name": "Black pepper",
+    "nutrients": [
+        {
+            "name": "calories",
+            "unit": "kcal",
+            "amountPer100g": 251.0
+        },
+        {
+            "name": "water",
+            "unit": "g",
+            "amountPer100g": 12.46
+        },
+        {
+            "name": "protein",
+            "unit": "g",
+            "amountPer100g": 10.39
+        },
+        {
+            "name": "fat",
+            "unit": "g",
+            "amountPer100g": 3.26
+        },
+        {
+            "name": "carbohydrates",
+            "unit": "g",
+            "amountPer100g": 63.95
+        },
+        {
+            "name": "fiber",
+            "unit": "g",
+            "amountPer100g": 25.3
+        },
+        {
+            "name": "sugar",
+            "unit": "g",
+            "amountPer100g": 0.64
+        },
+        {
+            "name": "calcium",
+            "unit": "mg",
+            "amountPer100g": 443.0
+        },
+        {
+            "name": "iron",
+            "unit": "mg",
+            "amountPer100g": 9.71
+        },
+        {
+            "name": "magnesium",
+            "unit": "mg",
+            "amountPer100g": 171.0
+        },
+        {
+            "name": "phosphorus",
+            "unit": "mg",
+            "amountPer100g": 158.0
+        },
+        {
+            "name": "potassium",
+            "unit": "mg",
+            "amountPer100g": 1329.0
+        },
+        {
+            "name": "sodium",
+            "unit": "mg",
+            "amountPer100g": 20.0
+        },
+        {
+            "name": "zinc",
+            "unit": "mg",
+            "amountPer100g": 1.19
+        },
+        {
+            "name": "copper",
+            "unit": "mg",
+            "amountPer100g": 1.33
+        },
+        {
+            "name": "selenium",
+            "unit": "µg",
+            "amountPer100g": 4.9
+        },
+        {
+            "name": "fluoride",
+            "unit": "µg",
+            "amountPer100g": 34.2
+        },
+        {
+            "name": "vitaminC",
+            "unit": "mg",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "thiamin",
+            "unit": "mg",
+            "amountPer100g": 0.108
+        },
+        {
+            "name": "riboflavin",
+            "unit": "mg",
+            "amountPer100g": 0.18
+        },
+        {
+            "name": "niacin",
+            "unit": "mg",
+            "amountPer100g": 1.143
+        },
+        {
+            "name": "pantothenicAcid",
+            "unit": "mg",
+            "amountPer100g": 1.399
+        },
+        {
+            "name": "vitaminB6",
+            "unit": "mg",
+            "amountPer100g": 0.291
+        },
+        {
+            "name": "folate",
+            "unit": "µg",
+            "amountPer100g": 17.0
+        },
+        {
+            "name": "choline",
+            "unit": "mg",
+            "amountPer100g": 11.3
+        },
+        {
+            "name": "vitaminB12",
+            "unit": "µg",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "vitaminA",
+            "unit": "µg",
+            "amountPer100g": 27.0
+        },
+        {
+            "name": "vitaminE",
+            "unit": "mg",
+            "amountPer100g": 1.04
+        },
+        {
+            "name": "vitaminD",
+            "unit": "µg",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "vitaminK",
+            "unit": "µg",
+            "amountPer100g": 163.7
+        },
+        {
+            "name": "saturatedFat",
+            "unit": "g",
+            "amountPer100g": 1.392
+        },
+        {
+            "name": "transFat",
+            "unit": "g",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "alphaLinolenicAcid",
+            "unit": "g",
+            "amountPer100g": 0.152
+        }
+    ],
+    "unitOptions": [
+        {
+            "unitFullName": "gram",
+            "unitAbbreviation": "g",
+            "portionInGrams": 1.0
+        },
+        {
+            "unitFullName": "tsp",
+            "unitAbbreviation": "",
+            "portionInGrams": 2.3
+        },
+        {
+            "unitFullName": "tbsp",
+            "unitAbbreviation": "",
+            "portionInGrams": 6.9
+        },
+        {
+            "unitFullName": "dash",
+            "unitAbbreviation": "",
+            "portionInGrams": 0.1
+        }
+    ],
+    "attributes": [
+        "vegetarian",
+        "vegan",
+        "glutenFree",
+        "lactoseIntolerant",
+        "nutFree",
+        "soyFree",
+        "eggFree",
+        "halal",
+        "kosher"
+    ],
+    "annotations": [
+        "srLegacy"
+    ],
+    "sources": [
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-21). Spices, pepper, black via SR Legacy. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/170931"
+    ]
+}

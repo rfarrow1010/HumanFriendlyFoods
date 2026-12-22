@@ -182,11 +182,6 @@
             "unitFullName": "slice raw",
             "unitAbbreviation": "",
             "portionInGrams": 28.0
-        },
-        {
-            "unitFullName": "oz",
-            "unitAbbreviation": "",
-            "portionInGrams": 113.0
         }
     ],
     "attributes": [

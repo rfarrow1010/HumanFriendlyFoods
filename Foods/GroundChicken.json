@@ -1,0 +1,183 @@
+{
+    "name": "Ground chicken",
+    "nutrients": [
+        {
+            "name": "calories",
+            "unit": "kcal",
+            "amountPer100g": 143.0
+        },
+        {
+            "name": "water",
+            "unit": "g",
+            "amountPer100g": 73.24
+        },
+        {
+            "name": "protein",
+            "unit": "g",
+            "amountPer100g": 17.44
+        },
+        {
+            "name": "fat",
+            "unit": "g",
+            "amountPer100g": 8.1
+        },
+        {
+            "name": "carbohydrates",
+            "unit": "g",
+            "amountPer100g": 0.04
+        },
+        {
+            "name": "fiber",
+            "unit": "g",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "sugar",
+            "unit": "g",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "calcium",
+            "unit": "mg",
+            "amountPer100g": 6.0
+        },
+        {
+            "name": "iron",
+            "unit": "mg",
+            "amountPer100g": 0.82
+        },
+        {
+            "name": "magnesium",
+            "unit": "mg",
+            "amountPer100g": 21.0
+        },
+        {
+            "name": "phosphorus",
+            "unit": "mg",
+            "amountPer100g": 178.0
+        },
+        {
+            "name": "potassium",
+            "unit": "mg",
+            "amountPer100g": 522.0
+        },
+        {
+            "name": "sodium",
+            "unit": "mg",
+            "amountPer100g": 60.0
+        },
+        {
+            "name": "zinc",
+            "unit": "mg",
+            "amountPer100g": 1.47
+        },
+        {
+            "name": "copper",
+            "unit": "mg",
+            "amountPer100g": 0.065
+        },
+        {
+            "name": "selenium",
+            "unit": "µg",
+            "amountPer100g": 10.2
+        },
+        {
+            "name": "vitaminC",
+            "unit": "mg",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "thiamin",
+            "unit": "mg",
+            "amountPer100g": 0.109
+        },
+        {
+            "name": "riboflavin",
+            "unit": "mg",
+            "amountPer100g": 0.241
+        },
+        {
+            "name": "niacin",
+            "unit": "mg",
+            "amountPer100g": 5.575
+        },
+        {
+            "name": "pantothenicAcid",
+            "unit": "mg",
+            "amountPer100g": 1.092
+        },
+        {
+            "name": "vitaminB6",
+            "unit": "mg",
+            "amountPer100g": 0.512
+        },
+        {
+            "name": "folate",
+            "unit": "µg",
+            "amountPer100g": 1.0
+        },
+        {
+            "name": "choline",
+            "unit": "mg",
+            "amountPer100g": 58.8
+        },
+        {
+            "name": "vitaminB12",
+            "unit": "µg",
+            "amountPer100g": 0.56
+        },
+        {
+            "name": "vitaminA",
+            "unit": "µg",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "vitaminE",
+            "unit": "mg",
+            "amountPer100g": 0.27
+        },
+        {
+            "name": "vitaminK",
+            "unit": "µg",
+            "amountPer100g": 0.8
+        },
+        {
+            "name": "saturatedFat",
+            "unit": "g",
+            "amountPer100g": 2.301
+        },
+        {
+            "name": "transFat",
+            "unit": "g",
+            "amountPer100g": 0.065
+        },
+        {
+            "name": "alphaLinolenicAcid",
+            "unit": "g",
+            "amountPer100g": 0.057
+        }
+    ],
+    "unitOptions": [
+        {
+            "unitFullName": "gram",
+            "unitAbbreviation": "g",
+            "portionInGrams": 1.0
+        }
+    ],
+    "attributes": [
+        "glutenFree",
+        "lactoseIntolerant",
+        "nutFree",
+        "soyFree",
+        "eggFree",
+        "halal",
+        "kosher",
+        "protein"
+    ],
+    "annotations": [
+        "srLegacy"
+    ],
+    "sources": [
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-21). Chicken, ground, raw via SR Legacy. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/171116"
+    ]
+}

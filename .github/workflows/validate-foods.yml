@@ -6,6 +6,8 @@ on:
       - 'Foods/**'
       - 'Scripts/validate_food_data.py'
       - 'Scripts/test_salmon_vinegar.py'
+      - 'Scripts/test_ingredient_coverage.py'
+      - 'Scripts/import_ingredient_coverage.py'
       - 'Scripts/compile_json.py'
       - '.github/workflows/validate-foods.yml'
   push:
@@ -15,6 +17,8 @@ on:
       - 'Foods/**'
       - 'Scripts/validate_food_data.py'
       - 'Scripts/test_salmon_vinegar.py'
+      - 'Scripts/test_ingredient_coverage.py'
+      - 'Scripts/import_ingredient_coverage.py'
       - 'Scripts/compile_json.py'
       - '.github/workflows/validate-foods.yml'
 
@@ -33,6 +37,9 @@ jobs:
     
     - name: Run scoped salmon and vinegar regression tests
       run: python3 Scripts/test_salmon_vinegar.py
+
+    - name: Run scoped ingredient coverage regression tests
+      run: python3 Scripts/test_ingredient_coverage.py
 
     - name: Run food database validation
       id: validate

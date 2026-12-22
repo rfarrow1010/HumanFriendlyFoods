@@ -1,0 +1,192 @@
+{
+    "name": "Swordfish",
+    "nutrients": [
+        {
+            "name": "calories",
+            "unit": "kcal",
+            "amountPer100g": 144.0
+        },
+        {
+            "name": "water",
+            "unit": "g",
+            "amountPer100g": 73.38
+        },
+        {
+            "name": "protein",
+            "unit": "g",
+            "amountPer100g": 19.66
+        },
+        {
+            "name": "fat",
+            "unit": "g",
+            "amountPer100g": 6.65
+        },
+        {
+            "name": "carbohydrates",
+            "unit": "g",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "fiber",
+            "unit": "g",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "sugar",
+            "unit": "g",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "calcium",
+            "unit": "mg",
+            "amountPer100g": 5.0
+        },
+        {
+            "name": "iron",
+            "unit": "mg",
+            "amountPer100g": 0.38
+        },
+        {
+            "name": "magnesium",
+            "unit": "mg",
+            "amountPer100g": 29.0
+        },
+        {
+            "name": "phosphorus",
+            "unit": "mg",
+            "amountPer100g": 255.0
+        },
+        {
+            "name": "potassium",
+            "unit": "mg",
+            "amountPer100g": 418.0
+        },
+        {
+            "name": "sodium",
+            "unit": "mg",
+            "amountPer100g": 81.0
+        },
+        {
+            "name": "zinc",
+            "unit": "mg",
+            "amountPer100g": 0.66
+        },
+        {
+            "name": "copper",
+            "unit": "mg",
+            "amountPer100g": 0.039
+        },
+        {
+            "name": "selenium",
+            "unit": "µg",
+            "amountPer100g": 57.4
+        },
+        {
+            "name": "vitaminC",
+            "unit": "mg",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "thiamin",
+            "unit": "mg",
+            "amountPer100g": 0.075
+        },
+        {
+            "name": "riboflavin",
+            "unit": "mg",
+            "amountPer100g": 0.053
+        },
+        {
+            "name": "niacin",
+            "unit": "mg",
+            "amountPer100g": 7.76
+        },
+        {
+            "name": "pantothenicAcid",
+            "unit": "mg",
+            "amountPer100g": 0.35
+        },
+        {
+            "name": "vitaminB6",
+            "unit": "mg",
+            "amountPer100g": 0.543
+        },
+        {
+            "name": "folate",
+            "unit": "µg",
+            "amountPer100g": 2.0
+        },
+        {
+            "name": "choline",
+            "unit": "mg",
+            "amountPer100g": 65.0
+        },
+        {
+            "name": "vitaminB12",
+            "unit": "µg",
+            "amountPer100g": 1.7
+        },
+        {
+            "name": "vitaminA",
+            "unit": "µg",
+            "amountPer100g": 36.0
+        },
+        {
+            "name": "vitaminE",
+            "unit": "mg",
+            "amountPer100g": 2.02
+        },
+        {
+            "name": "vitaminD",
+            "unit": "µg",
+            "amountPer100g": 13.9
+        },
+        {
+            "name": "vitaminK",
+            "unit": "µg",
+            "amountPer100g": 0.1
+        },
+        {
+            "name": "saturatedFat",
+            "unit": "g",
+            "amountPer100g": 1.614
+        },
+        {
+            "name": "transFat",
+            "unit": "g",
+            "amountPer100g": 0.047
+        },
+        {
+            "name": "alphaLinolenicAcid",
+            "unit": "g",
+            "amountPer100g": 0.027
+        }
+    ],
+    "unitOptions": [
+        {
+            "unitFullName": "gram",
+            "unitAbbreviation": "g",
+            "portionInGrams": 1.0
+        },
+        {
+            "unitFullName": "piece (4-1/2\" x 2-1/8\" x 7/8\")",
+            "unitAbbreviation": "",
+            "portionInGrams": 136.0
+        }
+    ],
+    "attributes": [
+        "glutenFree",
+        "lactoseIntolerant",
+        "nutFree",
+        "soyFree",
+        "eggFree",
+        "halal",
+        "protein"
+    ],
+    "annotations": [
+        "srLegacy"
+    ],
+    "sources": [
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-21). Fish, swordfish, raw via SR Legacy. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/173703"
+    ]
+}

@@ -177,11 +177,6 @@
             "unitFullName": "fillet",
             "unitAbbreviation": "",
             "portionInGrams": 231.0
-        },
-        {
-            "unitFullName": "oz",
-            "unitAbbreviation": "",
-            "portionInGrams": 85.0
         }
     ],
     "attributes": [

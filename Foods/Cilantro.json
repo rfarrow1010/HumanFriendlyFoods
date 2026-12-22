@@ -1,0 +1,195 @@
+{
+    "name": "Cilantro",
+    "nutrients": [
+        {
+            "name": "calories",
+            "unit": "kcal",
+            "amountPer100g": 23.0
+        },
+        {
+            "name": "water",
+            "unit": "g",
+            "amountPer100g": 92.21
+        },
+        {
+            "name": "protein",
+            "unit": "g",
+            "amountPer100g": 2.13
+        },
+        {
+            "name": "fat",
+            "unit": "g",
+            "amountPer100g": 0.52
+        },
+        {
+            "name": "carbohydrates",
+            "unit": "g",
+            "amountPer100g": 3.67
+        },
+        {
+            "name": "fiber",
+            "unit": "g",
+            "amountPer100g": 2.8
+        },
+        {
+            "name": "sugar",
+            "unit": "g",
+            "amountPer100g": 0.87
+        },
+        {
+            "name": "calcium",
+            "unit": "mg",
+            "amountPer100g": 67.0
+        },
+        {
+            "name": "iron",
+            "unit": "mg",
+            "amountPer100g": 1.77
+        },
+        {
+            "name": "magnesium",
+            "unit": "mg",
+            "amountPer100g": 26.0
+        },
+        {
+            "name": "phosphorus",
+            "unit": "mg",
+            "amountPer100g": 48.0
+        },
+        {
+            "name": "potassium",
+            "unit": "mg",
+            "amountPer100g": 521.0
+        },
+        {
+            "name": "sodium",
+            "unit": "mg",
+            "amountPer100g": 46.0
+        },
+        {
+            "name": "zinc",
+            "unit": "mg",
+            "amountPer100g": 0.5
+        },
+        {
+            "name": "copper",
+            "unit": "mg",
+            "amountPer100g": 0.225
+        },
+        {
+            "name": "selenium",
+            "unit": "µg",
+            "amountPer100g": 0.9
+        },
+        {
+            "name": "vitaminC",
+            "unit": "mg",
+            "amountPer100g": 27.0
+        },
+        {
+            "name": "thiamin",
+            "unit": "mg",
+            "amountPer100g": 0.067
+        },
+        {
+            "name": "riboflavin",
+            "unit": "mg",
+            "amountPer100g": 0.162
+        },
+        {
+            "name": "niacin",
+            "unit": "mg",
+            "amountPer100g": 1.114
+        },
+        {
+            "name": "pantothenicAcid",
+            "unit": "mg",
+            "amountPer100g": 0.57
+        },
+        {
+            "name": "vitaminB6",
+            "unit": "mg",
+            "amountPer100g": 0.149
+        },
+        {
+            "name": "folate",
+            "unit": "µg",
+            "amountPer100g": 62.0
+        },
+        {
+            "name": "choline",
+            "unit": "mg",
+            "amountPer100g": 12.8
+        },
+        {
+            "name": "vitaminB12",
+            "unit": "µg",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "vitaminA",
+            "unit": "µg",
+            "amountPer100g": 337.0
+        },
+        {
+            "name": "vitaminE",
+            "unit": "mg",
+            "amountPer100g": 2.5
+        },
+        {
+            "name": "vitaminD",
+            "unit": "µg",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "vitaminK",
+            "unit": "µg",
+            "amountPer100g": 310.0
+        },
+        {
+            "name": "saturatedFat",
+            "unit": "g",
+            "amountPer100g": 0.014
+        },
+        {
+            "name": "transFat",
+            "unit": "g",
+            "amountPer100g": 0.0
+        }
+    ],
+    "unitOptions": [
+        {
+            "unitFullName": "gram",
+            "unitAbbreviation": "g",
+            "portionInGrams": 1.0
+        },
+        {
+            "unitFullName": "cup",
+            "unitAbbreviation": "",
+            "portionInGrams": 16.0
+        },
+        {
+            "unitFullName": "sprig",
+            "unitAbbreviation": "",
+            "portionInGrams": 2.2222222222222223
+        }
+    ],
+    "attributes": [
+        "vegetarian",
+        "vegan",
+        "glutenFree",
+        "lactoseIntolerant",
+        "nutFree",
+        "soyFree",
+        "eggFree",
+        "halal",
+        "kosher",
+        "vegetables"
+    ],
+    "annotations": [
+        "srLegacy"
+    ],
+    "sources": [
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-21). Coriander (cilantro) leaves, raw via SR Legacy. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/169997"
+    ]
+}

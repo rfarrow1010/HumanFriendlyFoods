@@ -1,0 +1,178 @@
+{
+    "name": "Duck meat",
+    "nutrients": [
+        {
+            "name": "calories",
+            "unit": "kcal",
+            "amountPer100g": 135.0
+        },
+        {
+            "name": "water",
+            "unit": "g",
+            "amountPer100g": 73.77
+        },
+        {
+            "name": "protein",
+            "unit": "g",
+            "amountPer100g": 18.28
+        },
+        {
+            "name": "fat",
+            "unit": "g",
+            "amountPer100g": 5.95
+        },
+        {
+            "name": "carbohydrates",
+            "unit": "g",
+            "amountPer100g": 0.94
+        },
+        {
+            "name": "fiber",
+            "unit": "g",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "sugar",
+            "unit": "g",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "calcium",
+            "unit": "mg",
+            "amountPer100g": 11.0
+        },
+        {
+            "name": "iron",
+            "unit": "mg",
+            "amountPer100g": 2.4
+        },
+        {
+            "name": "magnesium",
+            "unit": "mg",
+            "amountPer100g": 19.0
+        },
+        {
+            "name": "phosphorus",
+            "unit": "mg",
+            "amountPer100g": 203.0
+        },
+        {
+            "name": "potassium",
+            "unit": "mg",
+            "amountPer100g": 271.0
+        },
+        {
+            "name": "sodium",
+            "unit": "mg",
+            "amountPer100g": 74.0
+        },
+        {
+            "name": "zinc",
+            "unit": "mg",
+            "amountPer100g": 1.9
+        },
+        {
+            "name": "copper",
+            "unit": "mg",
+            "amountPer100g": 0.253
+        },
+        {
+            "name": "selenium",
+            "unit": "µg",
+            "amountPer100g": 13.9
+        },
+        {
+            "name": "vitaminC",
+            "unit": "mg",
+            "amountPer100g": 5.8
+        },
+        {
+            "name": "thiamin",
+            "unit": "mg",
+            "amountPer100g": 0.36
+        },
+        {
+            "name": "riboflavin",
+            "unit": "mg",
+            "amountPer100g": 0.45
+        },
+        {
+            "name": "niacin",
+            "unit": "mg",
+            "amountPer100g": 5.3
+        },
+        {
+            "name": "pantothenicAcid",
+            "unit": "mg",
+            "amountPer100g": 1.6
+        },
+        {
+            "name": "vitaminB6",
+            "unit": "mg",
+            "amountPer100g": 0.34
+        },
+        {
+            "name": "folate",
+            "unit": "µg",
+            "amountPer100g": 25.0
+        },
+        {
+            "name": "choline",
+            "unit": "mg",
+            "amountPer100g": 53.6
+        },
+        {
+            "name": "vitaminB12",
+            "unit": "µg",
+            "amountPer100g": 0.4
+        },
+        {
+            "name": "vitaminA",
+            "unit": "µg",
+            "amountPer100g": 24.0
+        },
+        {
+            "name": "vitaminE",
+            "unit": "mg",
+            "amountPer100g": 0.7
+        },
+        {
+            "name": "vitaminD",
+            "unit": "µg",
+            "amountPer100g": 0.1
+        },
+        {
+            "name": "vitaminK",
+            "unit": "µg",
+            "amountPer100g": 2.8
+        },
+        {
+            "name": "saturatedFat",
+            "unit": "g",
+            "amountPer100g": 2.32
+        }
+    ],
+    "unitOptions": [
+        {
+            "unitFullName": "gram",
+            "unitAbbreviation": "g",
+            "portionInGrams": 1.0
+        }
+    ],
+    "attributes": [
+        "glutenFree",
+        "lactoseIntolerant",
+        "nutFree",
+        "soyFree",
+        "eggFree",
+        "halal",
+        "kosher",
+        "protein"
+    ],
+    "annotations": [
+        "srLegacy"
+    ],
+    "sources": [
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-21). Duck, domesticated, meat only, raw via SR Legacy. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/172410"
+    ]
+}

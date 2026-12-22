@@ -174,11 +174,6 @@
             "portionInGrams": 1.0
         },
         {
-            "unitFullName": "oz",
-            "unitAbbreviation": "",
-            "portionInGrams": 113.0
-        },
-        {
             "unitFullName": "steak",
             "unitAbbreviation": "",
             "portionInGrams": 268.0

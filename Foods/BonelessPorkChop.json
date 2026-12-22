@@ -1,0 +1,191 @@
+{
+    "name": "Boneless pork chop",
+    "nutrients": [
+        {
+            "name": "calories",
+            "unit": "kcal",
+            "amountPer100g": 155.0
+        },
+        {
+            "name": "water",
+            "unit": "g",
+            "amountPer100g": 70.38
+        },
+        {
+            "name": "protein",
+            "unit": "g",
+            "amountPer100g": 21.55
+        },
+        {
+            "name": "fat",
+            "unit": "g",
+            "amountPer100g": 6.94
+        },
+        {
+            "name": "carbohydrates",
+            "unit": "g",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "fiber",
+            "unit": "g",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "sugar",
+            "unit": "g",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "calcium",
+            "unit": "mg",
+            "amountPer100g": 7.0
+        },
+        {
+            "name": "iron",
+            "unit": "mg",
+            "amountPer100g": 0.5
+        },
+        {
+            "name": "magnesium",
+            "unit": "mg",
+            "amountPer100g": 26.0
+        },
+        {
+            "name": "phosphorus",
+            "unit": "mg",
+            "amountPer100g": 226.0
+        },
+        {
+            "name": "potassium",
+            "unit": "mg",
+            "amountPer100g": 373.0
+        },
+        {
+            "name": "sodium",
+            "unit": "mg",
+            "amountPer100g": 48.0
+        },
+        {
+            "name": "zinc",
+            "unit": "mg",
+            "amountPer100g": 1.55
+        },
+        {
+            "name": "copper",
+            "unit": "mg",
+            "amountPer100g": 0.056
+        },
+        {
+            "name": "selenium",
+            "unit": "µg",
+            "amountPer100g": 33.1
+        },
+        {
+            "name": "vitaminC",
+            "unit": "mg",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "thiamin",
+            "unit": "mg",
+            "amountPer100g": 0.667
+        },
+        {
+            "name": "riboflavin",
+            "unit": "mg",
+            "amountPer100g": 0.185
+        },
+        {
+            "name": "niacin",
+            "unit": "mg",
+            "amountPer100g": 7.988
+        },
+        {
+            "name": "pantothenicAcid",
+            "unit": "mg",
+            "amountPer100g": 0.727
+        },
+        {
+            "name": "vitaminB6",
+            "unit": "mg",
+            "amountPer100g": 0.726
+        },
+        {
+            "name": "folate",
+            "unit": "µg",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "choline",
+            "unit": "mg",
+            "amountPer100g": 57.8
+        },
+        {
+            "name": "vitaminB12",
+            "unit": "µg",
+            "amountPer100g": 0.53
+        },
+        {
+            "name": "vitaminA",
+            "unit": "µg",
+            "amountPer100g": 1.0
+        },
+        {
+            "name": "vitaminE",
+            "unit": "mg",
+            "amountPer100g": 0.13
+        },
+        {
+            "name": "vitaminD",
+            "unit": "µg",
+            "amountPer100g": 0.4
+        },
+        {
+            "name": "vitaminK",
+            "unit": "µg",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "saturatedFat",
+            "unit": "g",
+            "amountPer100g": 2.45
+        },
+        {
+            "name": "transFat",
+            "unit": "g",
+            "amountPer100g": 0.064
+        },
+        {
+            "name": "alphaLinolenicAcid",
+            "unit": "g",
+            "amountPer100g": 0.032
+        }
+    ],
+    "unitOptions": [
+        {
+            "unitFullName": "gram",
+            "unitAbbreviation": "g",
+            "portionInGrams": 1.0
+        },
+        {
+            "unitFullName": "chop",
+            "unitAbbreviation": "",
+            "portionInGrams": 185.0
+        }
+    ],
+    "attributes": [
+        "glutenFree",
+        "lactoseIntolerant",
+        "nutFree",
+        "soyFree",
+        "eggFree",
+        "protein"
+    ],
+    "annotations": [
+        "srLegacy"
+    ],
+    "sources": [
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-21). Pork, fresh, loin, top loin (chops), boneless, separable lean and fat, raw via SR Legacy. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/167839"
+    ]
+}

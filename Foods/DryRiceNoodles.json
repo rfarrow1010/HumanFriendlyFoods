@@ -172,11 +172,6 @@
             "unitFullName": "gram",
             "unitAbbreviation": "g",
             "portionInGrams": 1.0
-        },
-        {
-            "unitFullName": "oz",
-            "unitAbbreviation": "",
-            "portionInGrams": 57.0
         }
     ],
     "attributes": [

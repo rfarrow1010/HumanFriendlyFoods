@@ -174,11 +174,6 @@
             "portionInGrams": 1.0
         },
         {
-            "unitFullName": "oz",
-            "unitAbbreviation": "",
-            "portionInGrams": 85.0
-        },
-        {
             "unitFullName": "slice",
             "unitAbbreviation": "",
             "portionInGrams": 11.5

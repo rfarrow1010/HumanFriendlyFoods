@@ -1,0 +1,178 @@
+{
+    "name": "Ground lamb",
+    "nutrients": [
+        {
+            "name": "calories",
+            "unit": "kcal",
+            "amountPer100g": 282.0
+        },
+        {
+            "name": "water",
+            "unit": "g",
+            "amountPer100g": 59.47
+        },
+        {
+            "name": "protein",
+            "unit": "g",
+            "amountPer100g": 16.56
+        },
+        {
+            "name": "fat",
+            "unit": "g",
+            "amountPer100g": 23.41
+        },
+        {
+            "name": "carbohydrates",
+            "unit": "g",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "fiber",
+            "unit": "g",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "sugar",
+            "unit": "g",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "calcium",
+            "unit": "mg",
+            "amountPer100g": 16.0
+        },
+        {
+            "name": "iron",
+            "unit": "mg",
+            "amountPer100g": 1.55
+        },
+        {
+            "name": "magnesium",
+            "unit": "mg",
+            "amountPer100g": 21.0
+        },
+        {
+            "name": "phosphorus",
+            "unit": "mg",
+            "amountPer100g": 157.0
+        },
+        {
+            "name": "potassium",
+            "unit": "mg",
+            "amountPer100g": 222.0
+        },
+        {
+            "name": "sodium",
+            "unit": "mg",
+            "amountPer100g": 59.0
+        },
+        {
+            "name": "zinc",
+            "unit": "mg",
+            "amountPer100g": 3.41
+        },
+        {
+            "name": "copper",
+            "unit": "mg",
+            "amountPer100g": 0.101
+        },
+        {
+            "name": "selenium",
+            "unit": "µg",
+            "amountPer100g": 18.8
+        },
+        {
+            "name": "vitaminC",
+            "unit": "mg",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "thiamin",
+            "unit": "mg",
+            "amountPer100g": 0.11
+        },
+        {
+            "name": "riboflavin",
+            "unit": "mg",
+            "amountPer100g": 0.21
+        },
+        {
+            "name": "niacin",
+            "unit": "mg",
+            "amountPer100g": 5.96
+        },
+        {
+            "name": "pantothenicAcid",
+            "unit": "mg",
+            "amountPer100g": 0.65
+        },
+        {
+            "name": "vitaminB6",
+            "unit": "mg",
+            "amountPer100g": 0.13
+        },
+        {
+            "name": "folate",
+            "unit": "µg",
+            "amountPer100g": 18.0
+        },
+        {
+            "name": "choline",
+            "unit": "mg",
+            "amountPer100g": 69.3
+        },
+        {
+            "name": "vitaminB12",
+            "unit": "µg",
+            "amountPer100g": 2.31
+        },
+        {
+            "name": "vitaminA",
+            "unit": "µg",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "vitaminE",
+            "unit": "mg",
+            "amountPer100g": 0.2
+        },
+        {
+            "name": "vitaminD",
+            "unit": "µg",
+            "amountPer100g": 0.1
+        },
+        {
+            "name": "vitaminK",
+            "unit": "µg",
+            "amountPer100g": 3.6
+        },
+        {
+            "name": "saturatedFat",
+            "unit": "g",
+            "amountPer100g": 10.19
+        }
+    ],
+    "unitOptions": [
+        {
+            "unitFullName": "gram",
+            "unitAbbreviation": "g",
+            "portionInGrams": 1.0
+        }
+    ],
+    "attributes": [
+        "glutenFree",
+        "lactoseIntolerant",
+        "nutFree",
+        "soyFree",
+        "eggFree",
+        "halal",
+        "kosher",
+        "protein"
+    ],
+    "annotations": [
+        "srLegacy"
+    ],
+    "sources": [
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-21). Lamb, ground, raw via SR Legacy. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/174370"
+    ]
+}

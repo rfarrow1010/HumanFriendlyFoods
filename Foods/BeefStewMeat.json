@@ -1,0 +1,188 @@
+{
+    "name": "Beef stew meat",
+    "nutrients": [
+        {
+            "name": "calories",
+            "unit": "kcal",
+            "amountPer100g": 128.0
+        },
+        {
+            "name": "water",
+            "unit": "g",
+            "amountPer100g": 72.51
+        },
+        {
+            "name": "protein",
+            "unit": "g",
+            "amountPer100g": 21.75
+        },
+        {
+            "name": "fat",
+            "unit": "g",
+            "amountPer100g": 4.48
+        },
+        {
+            "name": "carbohydrates",
+            "unit": "g",
+            "amountPer100g": 0.16
+        },
+        {
+            "name": "fiber",
+            "unit": "g",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "sugar",
+            "unit": "g",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "calcium",
+            "unit": "mg",
+            "amountPer100g": 13.0
+        },
+        {
+            "name": "iron",
+            "unit": "mg",
+            "amountPer100g": 2.12
+        },
+        {
+            "name": "magnesium",
+            "unit": "mg",
+            "amountPer100g": 21.0
+        },
+        {
+            "name": "phosphorus",
+            "unit": "mg",
+            "amountPer100g": 213.0
+        },
+        {
+            "name": "potassium",
+            "unit": "mg",
+            "amountPer100g": 367.0
+        },
+        {
+            "name": "sodium",
+            "unit": "mg",
+            "amountPer100g": 80.0
+        },
+        {
+            "name": "zinc",
+            "unit": "mg",
+            "amountPer100g": 5.43
+        },
+        {
+            "name": "copper",
+            "unit": "mg",
+            "amountPer100g": 0.088
+        },
+        {
+            "name": "selenium",
+            "unit": "µg",
+            "amountPer100g": 24.2
+        },
+        {
+            "name": "vitaminC",
+            "unit": "mg",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "thiamin",
+            "unit": "mg",
+            "amountPer100g": 0.08
+        },
+        {
+            "name": "riboflavin",
+            "unit": "mg",
+            "amountPer100g": 0.17
+        },
+        {
+            "name": "niacin",
+            "unit": "mg",
+            "amountPer100g": 5.003
+        },
+        {
+            "name": "pantothenicAcid",
+            "unit": "mg",
+            "amountPer100g": 0.665
+        },
+        {
+            "name": "vitaminB6",
+            "unit": "mg",
+            "amountPer100g": 0.567
+        },
+        {
+            "name": "folate",
+            "unit": "µg",
+            "amountPer100g": 3.0
+        },
+        {
+            "name": "choline",
+            "unit": "mg",
+            "amountPer100g": 71.8
+        },
+        {
+            "name": "vitaminB12",
+            "unit": "µg",
+            "amountPer100g": 2.3
+        },
+        {
+            "name": "vitaminA",
+            "unit": "µg",
+            "amountPer100g": 2.0
+        },
+        {
+            "name": "vitaminE",
+            "unit": "mg",
+            "amountPer100g": 0.17
+        },
+        {
+            "name": "vitaminD",
+            "unit": "µg",
+            "amountPer100g": 0.1
+        },
+        {
+            "name": "vitaminK",
+            "unit": "µg",
+            "amountPer100g": 1.5
+        },
+        {
+            "name": "saturatedFat",
+            "unit": "g",
+            "amountPer100g": 1.86
+        },
+        {
+            "name": "transFat",
+            "unit": "g",
+            "amountPer100g": 0.231
+        },
+        {
+            "name": "alphaLinolenicAcid",
+            "unit": "g",
+            "amountPer100g": 0.004
+        }
+    ],
+    "unitOptions": [
+        {
+            "unitFullName": "gram",
+            "unitAbbreviation": "g",
+            "portionInGrams": 1.0
+        }
+    ],
+    "attributes": [
+        "glutenFree",
+        "lactoseIntolerant",
+        "nutFree",
+        "soyFree",
+        "eggFree",
+        "halal",
+        "kosher",
+        "protein"
+    ],
+    "annotations": [
+        "srLegacy"
+    ],
+    "sources": [
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-21). Beef, chuck for stew, separable lean and fat, all grades, raw via SR Legacy. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/171206"
+    ]
+}

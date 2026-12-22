@@ -123,6 +123,49 @@ The broad validator's indiscriminate zero-macro list grows from 49 to 50 because
 MEXT explicitly reports rice vinegar's fat as zero; the scoped source gate
 accepts that reported zero, not an unknown-value placeholder.
 
+## Ingredient coverage and energy corrections (v39 candidate)
+
+`Scripts/import_ingredient_coverage.py` reproduces 42 new foods from the official
+[SR Legacy April 2018 CSV](https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip)
+and corrects existing records from the
+[Foundation October 2026 CSV](https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2026-10-29.zip).
+All existing names are unchanged.
+
+**New foods:** 70%, 75%, 85%, 95% and 97% lean ground beef; top sirloin steak, beef
+tenderloin steak, beef stew meat, chuck roast, beef brisket and eye of round roast;
+ground lamb, veal, bison, chicken and 85% lean turkey; boneless pork chop and sliced
+ham; chicken thigh, drumstick and wing with skin; duck meat; tilapia, halibut,
+yellowfin tuna, rainbow trout, catfish, haddock, mahi mahi, swordfish and scallops;
+egg white; lemon, lemon peel, eggplant, cremini mushroom, raw sweet potato, sweet corn
+and buckwheat groats; black pepper, cayenne pepper and cilantro. Each fat level and
+skin state remains a separate food.
+
+Every USDA portion for these records is either mapped or explicitly excluded.
+Ounce and pound portions are omitted because consumers use exact mass units;
+patties cooked from raw weight, carcass yields and multi-item packages are excluded.
+Halibut's half-fillet portion is stored as a whole 408 g fillet. Kosher is omitted
+for catfish, swordfish and scallops; halal follows the existing shrimp record.
+
+**Energy corrections:** seven Foundation records reported zero calories because their
+energy is published only under nutrients 2047/2048. They now use nutrient 2048
+(Atwater specific factors), matching the repository's other Foundation records:
+green, yellow, red and orange bell pepper; red and green grapes; and tomato.
+
+**Ounce labels:** twelve records labeled a multi-ounce serving as one `oz` (for
+example, cod's 3-oz 85 g serving). Those labels are removed; consumers use exact
+ounce mass.
+
+```bash
+curl -fsSL https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip -o /tmp/sr-legacy.zip
+curl -fsSL https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2026-10-29.zip -o /tmp/foundation.zip
+python3 Scripts/import_ingredient_coverage.py /tmp/sr-legacy.zip /tmp/foundation.zip
+python3 Scripts/test_ingredient_coverage.py /tmp/sr-legacy.zip /tmp/foundation.zip
+python3 Scripts/compile_json.py FoodData.json v39
+```
+
+The broad validator's missing-required-macro list drops from 7 to 0. Its other
+historical warnings are unchanged by this scoped import.
+
 ## add_missing_ingredients.py
 
 This script fetches nutritional data from the USDA FoodData Central API and creates individual JSON files in the `Foods/` directory.
