@@ -1,0 +1,174 @@
+{
+    "name": "Soy milk",
+    "nutrients": [
+        {
+            "name": "calories",
+            "unit": "kcal",
+            "amountPer100g": 38.485
+        },
+        {
+            "name": "water",
+            "unit": "g",
+            "amountPer100g": 92.4
+        },
+        {
+            "name": "protein",
+            "unit": "g",
+            "amountPer100g": 3.546875
+        },
+        {
+            "name": "fat",
+            "unit": "g",
+            "amountPer100g": 2.125
+        },
+        {
+            "name": "carbohydrates",
+            "unit": "g",
+            "amountPer100g": 1.293125
+        },
+        {
+            "name": "fiber",
+            "unit": "g",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "sugar",
+            "unit": "g",
+            "amountPer100g": 0.5569
+        },
+        {
+            "name": "calcium",
+            "unit": "mg",
+            "amountPer100g": 101.0
+        },
+        {
+            "name": "iron",
+            "unit": "mg",
+            "amountPer100g": 0.5416
+        },
+        {
+            "name": "magnesium",
+            "unit": "mg",
+            "amountPer100g": 21.54
+        },
+        {
+            "name": "phosphorus",
+            "unit": "mg",
+            "amountPer100g": 68.65
+        },
+        {
+            "name": "potassium",
+            "unit": "mg",
+            "amountPer100g": 158.2
+        },
+        {
+            "name": "sodium",
+            "unit": "mg",
+            "amountPer100g": 34.28
+        },
+        {
+            "name": "zinc",
+            "unit": "mg",
+            "amountPer100g": 0.3118
+        },
+        {
+            "name": "copper",
+            "unit": "mg",
+            "amountPer100g": 0.1078
+        },
+        {
+            "name": "selenium",
+            "unit": "µg",
+            "amountPer100g": 1.942
+        },
+        {
+            "name": "thiamin",
+            "unit": "mg",
+            "amountPer100g": 0.06319
+        },
+        {
+            "name": "riboflavin",
+            "unit": "mg",
+            "amountPer100g": 0.084
+        },
+        {
+            "name": "niacin",
+            "unit": "mg",
+            "amountPer100g": 0.2356
+        },
+        {
+            "name": "vitaminB6",
+            "unit": "mg",
+            "amountPer100g": 0.05525
+        },
+        {
+            "name": "folate",
+            "unit": "µg",
+            "amountPer100g": 19.69
+        },
+        {
+            "name": "vitaminB12",
+            "unit": "µg",
+            "amountPer100g": 0.3931
+        },
+        {
+            "name": "vitaminA",
+            "unit": "µg",
+            "amountPer100g": 58.2
+        },
+        {
+            "name": "vitaminE",
+            "unit": "mg",
+            "amountPer100g": 0.1557
+        },
+        {
+            "name": "vitaminD",
+            "unit": "µg",
+            "amountPer100g": 0.681
+        },
+        {
+            "name": "saturatedFat",
+            "unit": "g",
+            "amountPer100g": 0.3138
+        },
+        {
+            "name": "transFat",
+            "unit": "g",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "alphaLinolenicAcid",
+            "unit": "g",
+            "amountPer100g": 0.1664
+        }
+    ],
+    "unitOptions": [
+        {
+            "unitFullName": "gram",
+            "unitAbbreviation": "g",
+            "portionInGrams": 1.0
+        },
+        {
+            "unitFullName": "cup",
+            "unitAbbreviation": "",
+            "portionInGrams": 243.0
+        }
+    ],
+    "attributes": [
+        "vegetarian",
+        "vegan",
+        "glutenFree",
+        "lactoseIntolerant",
+        "nutFree",
+        "eggFree",
+        "halal",
+        "kosher"
+    ],
+    "annotations": [
+        "foundation"
+    ],
+    "sources": [
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Soy milk, unsweetened, plain, shelf stable via Foundation Foods. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/1999630",
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Soymilk (all flavors), unsweetened, with added calcium, vitamins A and D via SR Legacy (household portion weights). USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/175215"
+    ]
+}

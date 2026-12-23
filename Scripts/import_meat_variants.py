@@ -14,6 +14,7 @@ ARCHIVE_URL = "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_
 ACCESS_DATE = "2026-09-28"
 
 # FDC ID, exact USDA description, friendly name, filename, attribute template.
+# Chicken breast with skin now comes from Foundation Foods (import_foundation_coverage.py).
 VARIANTS = {
     "173110": (
         "Beef, ground, 93% lean meat / 7% fat, raw",
@@ -32,12 +33,6 @@ VARIANTS = {
         "Grass-fed ribeye steak, lean and fat",
         "GrassFedRibeyeSteakLeanAndFat.json",
         "RibeyeSteak.json",
-    ),
-    "171474": (
-        "Chicken, broilers or fryers, breast, meat and skin, raw",
-        "Chicken breast, with skin",
-        "ChickenBreastWithSkin.json",
-        "ChickenBreast.json",
     ),
 }
 
@@ -115,11 +110,6 @@ def generate(archive_path, foods_dir):
             elif label == "roast" and portion["amount"] == "1":
                 unit = {"unitFullName": "roast", "unitAbbreviation": "",
                         "portionInGrams": weight}
-            elif label == "breast, bone removed" and portion["amount"] == "0.5":
-                unit = {"unitFullName": "half breast", "unitAbbreviation": "",
-                        "portionInGrams": weight}
-            elif label.startswith("breast, bone removed (yield"):
-                continue  # This yield is not a serving weight for a breast.
             else:
                 raise ValueError(f"Unreviewed portion {label!r} for {fdc_id}")
             units.append(unit)

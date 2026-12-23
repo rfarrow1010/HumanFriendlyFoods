@@ -1,0 +1,114 @@
+{
+    "name": "Farro",
+    "nutrients": [
+        {
+            "name": "calories",
+            "unit": "kcal",
+            "amountPer100g": 344.0049964
+        },
+        {
+            "name": "water",
+            "unit": "g",
+            "amountPer100g": 10.47
+        },
+        {
+            "name": "protein",
+            "unit": "g",
+            "amountPer100g": 12.63944
+        },
+        {
+            "name": "fat",
+            "unit": "g",
+            "amountPer100g": 3.103
+        },
+        {
+            "name": "carbohydrates",
+            "unit": "g",
+            "amountPer100g": 72.13156
+        },
+        {
+            "name": "fiber",
+            "unit": "g",
+            "amountPer100g": 7.31
+        },
+        {
+            "name": "calcium",
+            "unit": "mg",
+            "amountPer100g": 25.94
+        },
+        {
+            "name": "iron",
+            "unit": "mg",
+            "amountPer100g": 3.195
+        },
+        {
+            "name": "magnesium",
+            "unit": "mg",
+            "amountPer100g": 118.8
+        },
+        {
+            "name": "phosphorus",
+            "unit": "mg",
+            "amountPer100g": 367.5
+        },
+        {
+            "name": "potassium",
+            "unit": "mg",
+            "amountPer100g": 385.4
+        },
+        {
+            "name": "sodium",
+            "unit": "mg",
+            "amountPer100g": 0.845
+        },
+        {
+            "name": "zinc",
+            "unit": "mg",
+            "amountPer100g": 3.968
+        },
+        {
+            "name": "copper",
+            "unit": "mg",
+            "amountPer100g": 0.4703
+        },
+        {
+            "name": "thiamin",
+            "unit": "mg",
+            "amountPer100g": 0.3763
+        },
+        {
+            "name": "niacin",
+            "unit": "mg",
+            "amountPer100g": 5.816
+        },
+        {
+            "name": "vitaminB6",
+            "unit": "mg",
+            "amountPer100g": 0.2346
+        }
+    ],
+    "unitOptions": [
+        {
+            "unitFullName": "gram",
+            "unitAbbreviation": "g",
+            "portionInGrams": 1.0
+        }
+    ],
+    "attributes": [
+        "vegetarian",
+        "vegan",
+        "lactoseIntolerant",
+        "nutFree",
+        "soyFree",
+        "eggFree",
+        "halal",
+        "kosher",
+        "grains"
+    ],
+    "annotations": [
+        "foundation"
+    ],
+    "sources": [
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Farro, pearled, dry, raw via Foundation Foods. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/2710828"
+    ]
+}

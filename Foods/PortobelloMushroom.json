@@ -1,0 +1,141 @@
+{
+    "name": "Portobello mushroom",
+    "nutrients": [
+        {
+            "name": "calories",
+            "unit": "kcal",
+            "amountPer100g": 26.024813
+        },
+        {
+            "name": "water",
+            "unit": "g",
+            "amountPer100g": 91.48
+        },
+        {
+            "name": "protein",
+            "unit": "g",
+            "amountPer100g": 2.75
+        },
+        {
+            "name": "fat",
+            "unit": "g",
+            "amountPer100g": 0.3117
+        },
+        {
+            "name": "carbohydrates",
+            "unit": "g",
+            "amountPer100g": 4.6583
+        },
+        {
+            "name": "fiber",
+            "unit": "g",
+            "amountPer100g": 1.879
+        },
+        {
+            "name": "calcium",
+            "unit": "mg",
+            "amountPer100g": 3.235
+        },
+        {
+            "name": "iron",
+            "unit": "mg",
+            "amountPer100g": 0.139
+        },
+        {
+            "name": "magnesium",
+            "unit": "mg",
+            "amountPer100g": 9.037
+        },
+        {
+            "name": "phosphorus",
+            "unit": "mg",
+            "amountPer100g": 87.48
+        },
+        {
+            "name": "potassium",
+            "unit": "mg",
+            "amountPer100g": 349.3
+        },
+        {
+            "name": "sodium",
+            "unit": "mg",
+            "amountPer100g": 5.312
+        },
+        {
+            "name": "zinc",
+            "unit": "mg",
+            "amountPer100g": 0.3888
+        },
+        {
+            "name": "copper",
+            "unit": "mg",
+            "amountPer100g": 0.2033
+        },
+        {
+            "name": "selenium",
+            "unit": "µg",
+            "amountPer100g": 14.67
+        },
+        {
+            "name": "thiamin",
+            "unit": "mg",
+            "amountPer100g": 0.005167
+        },
+        {
+            "name": "riboflavin",
+            "unit": "mg",
+            "amountPer100g": 0.465
+        },
+        {
+            "name": "niacin",
+            "unit": "mg",
+            "amountPer100g": 3.898
+        },
+        {
+            "name": "vitaminB6",
+            "unit": "mg",
+            "amountPer100g": 0.09692
+        },
+        {
+            "name": "vitaminD",
+            "unit": "µg",
+            "amountPer100g": 0.0
+        }
+    ],
+    "unitOptions": [
+        {
+            "unitFullName": "gram",
+            "unitAbbreviation": "g",
+            "portionInGrams": 1.0
+        },
+        {
+            "unitFullName": "cup diced",
+            "unitAbbreviation": "",
+            "portionInGrams": 86.0
+        },
+        {
+            "unitFullName": "piece",
+            "unitAbbreviation": "",
+            "portionInGrams": 84.0
+        }
+    ],
+    "attributes": [
+        "vegetarian",
+        "vegan",
+        "glutenFree",
+        "lactoseIntolerant",
+        "nutFree",
+        "soyFree",
+        "eggFree",
+        "halal",
+        "kosher",
+        "vegetables"
+    ],
+    "annotations": [
+        "foundation"
+    ],
+    "sources": [
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Mushroom, portabella via Foundation Foods. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/2003598",
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Mushrooms, portabella, raw via SR Legacy (household portion weights). USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/169255"
+    ]
+}

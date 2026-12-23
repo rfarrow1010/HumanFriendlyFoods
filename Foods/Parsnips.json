@@ -1,0 +1,126 @@
+{
+    "name": "Parsnips",
+    "nutrients": [
+        {
+            "name": "calories",
+            "unit": "kcal",
+            "amountPer100g": 87.0745
+        },
+        {
+            "name": "water",
+            "unit": "g",
+            "amountPer100g": 77.75
+        },
+        {
+            "name": "protein",
+            "unit": "g",
+            "amountPer100g": 1.265625
+        },
+        {
+            "name": "fat",
+            "unit": "g",
+            "amountPer100g": 0.5381
+        },
+        {
+            "name": "carbohydrates",
+            "unit": "g",
+            "amountPer100g": 19.292275
+        },
+        {
+            "name": "fiber",
+            "unit": "g",
+            "amountPer100g": 5.351
+        },
+        {
+            "name": "sugar",
+            "unit": "g",
+            "amountPer100g": 10.52
+        },
+        {
+            "name": "calcium",
+            "unit": "mg",
+            "amountPer100g": 44.16
+        },
+        {
+            "name": "iron",
+            "unit": "mg",
+            "amountPer100g": 0.5053
+        },
+        {
+            "name": "magnesium",
+            "unit": "mg",
+            "amountPer100g": 22.0
+        },
+        {
+            "name": "phosphorus",
+            "unit": "mg",
+            "amountPer100g": 62.54
+        },
+        {
+            "name": "potassium",
+            "unit": "mg",
+            "amountPer100g": 492.6
+        },
+        {
+            "name": "sodium",
+            "unit": "mg",
+            "amountPer100g": 0.4913
+        },
+        {
+            "name": "zinc",
+            "unit": "mg",
+            "amountPer100g": 0.328
+        },
+        {
+            "name": "copper",
+            "unit": "mg",
+            "amountPer100g": 0.1161
+        },
+        {
+            "name": "vitaminC",
+            "unit": "mg",
+            "amountPer100g": 11.85
+        },
+        {
+            "name": "folate",
+            "unit": "µg",
+            "amountPer100g": 83.42
+        },
+        {
+            "name": "vitaminK",
+            "unit": "µg",
+            "amountPer100g": 0.1
+        }
+    ],
+    "unitOptions": [
+        {
+            "unitFullName": "gram",
+            "unitAbbreviation": "g",
+            "portionInGrams": 1.0
+        },
+        {
+            "unitFullName": "cup slices",
+            "unitAbbreviation": "",
+            "portionInGrams": 133.0
+        }
+    ],
+    "attributes": [
+        "vegetarian",
+        "vegan",
+        "glutenFree",
+        "lactoseIntolerant",
+        "nutFree",
+        "soyFree",
+        "eggFree",
+        "halal",
+        "kosher",
+        "vegetables"
+    ],
+    "annotations": [
+        "foundation"
+    ],
+    "sources": [
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Parsnips, raw via Foundation Foods. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/2747659",
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Parsnips, raw via SR Legacy (household portion weights). USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/170417"
+    ]
+}

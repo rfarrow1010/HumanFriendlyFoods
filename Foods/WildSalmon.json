@@ -27,16 +27,6 @@
             "amountPer100g": 0.0
         },
         {
-            "name": "fiber",
-            "unit": "g",
-            "amountPer100g": 0.0
-        },
-        {
-            "name": "sugar",
-            "unit": "g",
-            "amountPer100g": 0.0
-        },
-        {
             "name": "calcium",
             "unit": "mg",
             "amountPer100g": 14.84
@@ -82,84 +72,14 @@
             "amountPer100g": 30.2
         },
         {
-            "name": "fluoride",
-            "unit": "\u00b5g",
-            "amountPer100g": 0.0
-        },
-        {
-            "name": "vitaminC",
-            "unit": "mg",
-            "amountPer100g": 0.0
-        },
-        {
-            "name": "thiamin",
-            "unit": "mg",
-            "amountPer100g": 0.0
-        },
-        {
-            "name": "riboflavin",
-            "unit": "mg",
-            "amountPer100g": 0.0
-        },
-        {
-            "name": "niacin",
-            "unit": "mg",
-            "amountPer100g": 0.0
-        },
-        {
-            "name": "pantothenicAcid",
-            "unit": "mg",
-            "amountPer100g": 0.0
-        },
-        {
-            "name": "vitaminB6",
-            "unit": "mg",
-            "amountPer100g": 0.0
-        },
-        {
-            "name": "folate",
-            "unit": "\u00b5g",
-            "amountPer100g": 0.0
-        },
-        {
-            "name": "choline",
-            "unit": "mg",
-            "amountPer100g": 0.0
-        },
-        {
             "name": "vitaminB12",
             "unit": "\u00b5g",
             "amountPer100g": 5.16
         },
         {
-            "name": "vitaminA",
-            "unit": "\u00b5g",
-            "amountPer100g": 0.0
-        },
-        {
-            "name": "vitaminE",
-            "unit": "mg",
-            "amountPer100g": 0.0
-        },
-        {
-            "name": "vitaminD",
-            "unit": "\u00b5g",
-            "amountPer100g": 0.0
-        },
-        {
-            "name": "vitaminK",
-            "unit": "\u00b5g",
-            "amountPer100g": 0.0
-        },
-        {
             "name": "saturatedFat",
             "unit": "g",
             "amountPer100g": 0.722
-        },
-        {
-            "name": "transFat",
-            "unit": "g",
-            "amountPer100g": 0.0
         },
         {
             "name": "alphaLinolenicAcid",

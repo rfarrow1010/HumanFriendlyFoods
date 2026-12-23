@@ -1,0 +1,121 @@
+{
+    "name": "Arugula",
+    "nutrients": [
+        {
+            "name": "calories",
+            "unit": "kcal",
+            "amountPer100g": 25.9078525
+        },
+        {
+            "name": "water",
+            "unit": "g",
+            "amountPer100g": 90.94
+        },
+        {
+            "name": "protein",
+            "unit": "g",
+            "amountPer100g": 1.64875
+        },
+        {
+            "name": "fat",
+            "unit": "g",
+            "amountPer100g": 0.325
+        },
+        {
+            "name": "carbohydrates",
+            "unit": "g",
+            "amountPer100g": 5.36825
+        },
+        {
+            "name": "fiber",
+            "unit": "g",
+            "amountPer100g": 2.28
+        },
+        {
+            "name": "calcium",
+            "unit": "mg",
+            "amountPer100g": 203.7
+        },
+        {
+            "name": "iron",
+            "unit": "mg",
+            "amountPer100g": 1.393
+        },
+        {
+            "name": "magnesium",
+            "unit": "mg",
+            "amountPer100g": 42.65
+        },
+        {
+            "name": "phosphorus",
+            "unit": "mg",
+            "amountPer100g": 51.19
+        },
+        {
+            "name": "potassium",
+            "unit": "mg",
+            "amountPer100g": 406.8
+        },
+        {
+            "name": "sodium",
+            "unit": "mg",
+            "amountPer100g": 86.93
+        },
+        {
+            "name": "zinc",
+            "unit": "mg",
+            "amountPer100g": 0.3483
+        },
+        {
+            "name": "copper",
+            "unit": "mg",
+            "amountPer100g": 0.08273
+        },
+        {
+            "name": "vitaminC",
+            "unit": "mg",
+            "amountPer100g": 101.4
+        },
+        {
+            "name": "folate",
+            "unit": "µg",
+            "amountPer100g": 149.2
+        }
+    ],
+    "unitOptions": [
+        {
+            "unitFullName": "gram",
+            "unitAbbreviation": "g",
+            "portionInGrams": 1.0
+        },
+        {
+            "unitFullName": "leaf",
+            "unitAbbreviation": "",
+            "portionInGrams": 2.0
+        },
+        {
+            "unitFullName": "cup",
+            "unitAbbreviation": "",
+            "portionInGrams": 20.0
+        }
+    ],
+    "attributes": [
+        "vegetarian",
+        "vegan",
+        "glutenFree",
+        "lactoseIntolerant",
+        "nutFree",
+        "soyFree",
+        "eggFree",
+        "halal",
+        "kosher",
+        "vegetables"
+    ],
+    "annotations": [
+        "foundation"
+    ],
+    "sources": [
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Arugula, baby, raw via Foundation Foods. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/2710822",
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Arugula, raw via SR Legacy (household portion weights). USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/169387"
+    ]
+}

@@ -46,8 +46,7 @@ The scoped tests check source identity, fat/protein/energy regressions,
 uniqueness of names and new source IDs, and byte-deterministic compilation.
 The compiler sorts filenames to make the generated artifact reproducible.
 `FoodData.json` is ignored and remains a local build artifact; generating it
-does not publish or release it. The existing broad validator reports unrelated
-historical warnings and is not used as a new all-legacy gate.
+does not publish or release it.
 
 ## Sourced salmon mass units and rice vinegar (v39 candidate)
 
@@ -123,48 +122,82 @@ The broad validator's indiscriminate zero-macro list grows from 49 to 50 because
 MEXT explicitly reports rice vinegar's fat as zero; the scoped source gate
 accepts that reported zero, not an unknown-value placeholder.
 
-## Ingredient coverage and energy corrections (v39 candidate)
+## Ingredient coverage and Foundation preference (v40)
 
-`Scripts/import_ingredient_coverage.py` reproduces 42 new foods from the official
-[SR Legacy April 2018 CSV](https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip)
-and corrects existing records from the
-[Foundation October 2026 CSV](https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2026-10-29.zip).
-All existing names are unchanged.
+Foundation Foods is preferred over SR Legacy wherever USDA publishes a complete
+Foundation record (energy, protein, fat and carbohydrate) for the same identity.
+SR Legacy is used only when no such record exists. All existing food names are kept.
 
-**New foods:** 70%, 75%, 85%, 95% and 97% lean ground beef; top sirloin steak, beef
-tenderloin steak, beef stew meat, chuck roast, beef brisket and eye of round roast;
-ground lamb, veal, bison, chicken and 85% lean turkey; boneless pork chop and sliced
-ham; chicken thigh, drumstick and wing with skin; duck meat; tilapia, halibut,
-yellowfin tuna, rainbow trout, catfish, haddock, mahi mahi, swordfish and scallops;
-egg white; lemon, lemon peel, eggplant, cremini mushroom, raw sweet potato, sweet corn
-and buckwheat groats; black pepper, cayenne pepper and cilantro. Each fat level and
-skin state remains a separate food.
+### Foundation Foods coverage
 
-Every USDA portion for these records is either mapped or explicitly excluded.
-Ounce and pound portions are omitted because consumers use exact mass units;
-patties cooked from raw weight, carcass yields and multi-item packages are excluded.
-Halibut's half-fillet portion is stored as a whole 408 g fillet. Kosher is omitted
-for catfish, swordfish and scallops; halal follows the existing shrimp record.
+`Scripts/import_foundation_coverage.py` builds 59 Foundation-backed foods:
 
-**Energy corrections:** seven Foundation records reported zero calories because their
-energy is published only under nutrients 2047/2048. They now use nutrient 2048
-(Atwater specific factors), matching the repository's other Foundation records:
-green, yellow, red and orange bell pepper; red and green grapes; and tomato.
+- **Moved from SR Legacy:** top sirloin and tenderloin steak, chuck roast, eye of
+  round roast, ground lamb and bison, chicken breast/thigh/drumstick/wing with skin,
+  tilapia, halibut, yellowfin tuna, catfish, haddock, mahi mahi, swordfish, scallops (sea),
+  egg white, eggplant, cremini, raw sweet potato and sweet corn.
+- **New:** top round, pork belly, Alaska pollock, Chilean sea bass, snapper, bay scallops,
+  lobster tail, lump crab meat, squid; shiitake, portobello, oyster and enoki mushrooms;
+  jalapeno and poblano peppers; butternut and acorn squash; arugula, beets, parsnips,
+  collard greens and fennel bulb; farro, bulgur, buckwheat, wild rice and millet; oat,
+  almond and soy milk; ricotta, Swiss, Monterey Jack, provolone, queso fresco and cotija.
 
-**Ounce labels:** twelve records labeled a multi-ounce serving as one `oz` (for
-example, cod's 3-oz 85 g serving). Those labels are removed; consumers use exact
-ounce mass.
+Energy uses Atwater specific factors (958), then general factors (957), then analytical
+energy (208), matching existing Foundation records. Carbohydrate by difference that is
+slightly negative through measurement error is stored as zero. Nutrients USDA does not
+report are omitted. Foundation rarely publishes household portions, so reviewed SR
+Legacy portions of the same food are added and cited as a second source; species or
+product mismatches (Chilean vs mixed sea bass, lobster tail vs whole lobster, poblano vs
+generic green chili) get no borrowed portions. Farro, plain gluten grains and plant milks
+carry no invented food-group or allergen claims: farro and bulgur are not gluten-free,
+almond milk is not nut-free and soy milk is not soy-free.
+
+The importer also cleans existing records: 615 placeholder zeros that older Foundation
+imports stored for unreported nutrients are removed from 38 records (required macros are
+kept), and 19 records citing SR Legacy as their primary source are re-annotated
+`srLegacy` without data changes.
+
+USDA's 2026-10-29 Foundation CSV archive no longer contains its food or nutrient tables,
+and the JSON archive rounds amounts to three significant figures. Full-precision amounts
+therefore come from an FDC API snapshot; every snapshot description and amount is checked
+against the official JSON release (within its rounding) before use.
+
+### SR Legacy coverage
+
+`Scripts/import_ingredient_coverage.py` builds SR Legacy foods with no complete
+Foundation record: 70%, 75%, 85%, 95% and 97% lean ground beef; beef stew meat and
+brisket; ribeye cap steak (select, lean only); ground veal and chicken; 85% lean
+turkey; boneless pork chop and sliced ham; duck meat; rainbow trout; lemon and lemon
+peel; buckwheat groats; black pepper, cayenne and cilantro; and spaghetti squash,
+shallots and napa cabbage, whose Foundation records lack energy, fat and carbohydrate.
+Each fat level and skin state remains a separate food. Kosher is omitted for catfish,
+swordfish and shellfish; halal follows the existing shrimp record.
+
+It also corrects seven Foundation records that reported zero calories (bell peppers,
+grapes and tomato) using nutrient 2048, and removes twelve `oz` labels that described
+multi-ounce servings; consumers use exact ounce mass.
 
 ```bash
 curl -fsSL https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip -o /tmp/sr-legacy.zip
-curl -fsSL https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2026-10-29.zip -o /tmp/foundation.zip
-python3 Scripts/import_ingredient_coverage.py /tmp/sr-legacy.zip /tmp/foundation.zip
-python3 Scripts/test_ingredient_coverage.py /tmp/sr-legacy.zip /tmp/foundation.zip
-python3 Scripts/compile_json.py FoodData.json v39
+curl -fsSL https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_json_2026-10-29.zip -o /tmp/foundation.zip
+python3 Scripts/import_foundation_coverage.py fetch /tmp/fdc-snapshot.json  # --api-key KEY; DEMO_KEY by default
+python3 Scripts/import_ingredient_coverage.py /tmp/sr-legacy.zip /tmp/fdc-snapshot.json
+python3 Scripts/import_foundation_coverage.py generate /tmp/fdc-snapshot.json /tmp/foundation.zip /tmp/sr-legacy.zip
+python3 Scripts/test_ingredient_coverage.py /tmp/sr-legacy.zip /tmp/fdc-snapshot.json
+python3 Scripts/test_foundation_coverage.py /tmp/fdc-snapshot.json /tmp/foundation.zip /tmp/sr-legacy.zip
+python3 Scripts/compile_json.py FoodData.json v40
 ```
 
-The broad validator's missing-required-macro list drops from 7 to 0. Its other
-historical warnings are unchanged by this scoped import.
+## Validation
+
+`Scripts/validate_food_data.py` exits non-zero for blocking issues: missing required
+macros or zero calories (outside salt, baking soda and water), nutrients without units,
+negative amounts, unit options without a leading 1 g unit or with non-positive weights,
+and calories below 0.4 times the 4/9/4 kcal estimate from protein, fat and carbohydrate
+(the lowest curated ratio is baking powder, about 0.51; alcohol and acetic acid only
+raise energy, so the high side is not checked). Zero macronutrients, which are real for
+meat carbohydrate or oil protein, and mostly-zero foods are warnings only. The
+`Validate Food Database` workflow runs every scoped regression test and this validator.
 
 ## add_missing_ingredients.py
 

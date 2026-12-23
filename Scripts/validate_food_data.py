@@ -2,10 +2,16 @@
 """
 Validate food database entries for data quality issues.
 
-This script identifies:
-1. Nutrients with missing units
-2. Foods with suspiciously many zero values
-3. Foods with incomplete data
+Blocking issues (non-zero exit):
+1. Missing required macronutrients, or zero calories outside known zero-energy foods
+2. Nutrients with missing units
+3. Negative nutrient amounts
+4. Invalid unit options (no leading gram unit or non-positive portion weights)
+5. Calories far below the energy implied by protein, fat and carbohydrate
+
+Warnings (reported, not blocking): zero macronutrients, which are legitimate for many
+foods (carbohydrate in meat, protein in oils), and foods with mostly zero nutrients.
+Nutrients USDA does not report are omitted rather than stored as zero.
 """
 
 import json
@@ -97,6 +103,39 @@ def check_required_macros(food_data: Dict, filepath: Path) -> List[str]:
     return issues
 
 
+# Calories below this fraction of 4/9/4 kcal per gram of protein/fat/carbohydrate indicate a
+# missing or misread energy value. Fiber, organic acids and low-digestibility foods lower
+# real energy (the lowest curated ratio is baking powder, about 0.51); alcohol and acetic
+# acid raise it, so only the low side is checked.
+MIN_ENERGY_RATIO = 0.4
+MIN_ESTIMATED_KCAL = 20
+
+
+def check_negative_values(food_data: Dict) -> List[str]:
+    return [f"{n['name']} ({n['amountPer100g']})" for n in food_data.get('nutrients', [])
+            if n.get('amountPer100g', 0) < 0]
+
+
+def check_unit_options(food_data: Dict) -> List[str]:
+    units = food_data.get('unitOptions', [])
+    issues = []
+    if not units or units[0].get('unitFullName') != 'gram' or units[0].get('portionInGrams') != 1:
+        issues.append("first unit option must be gram (1 g)")
+    issues += [f"{u.get('unitFullName')!r} has non-positive portionInGrams"
+               for u in units if not u.get('portionInGrams', 0) > 0]
+    return issues
+
+
+def check_energy_consistency(food_data: Dict) -> List[str]:
+    values = {n['name']: n.get('amountPer100g', 0) for n in food_data.get('nutrients', [])}
+    if not {'calories', 'protein', 'fat', 'carbohydrates'} <= values.keys():
+        return []
+    estimate = 4 * values['protein'] + 9 * values['fat'] + 4 * values['carbohydrates']
+    if values['calories'] > 0 and estimate >= MIN_ESTIMATED_KCAL and values['calories'] < MIN_ENERGY_RATIO * estimate:
+        return [f"calories {values['calories']} < {MIN_ENERGY_RATIO} x macro estimate {estimate:.1f}"]
+    return []
+
+
 def check_missing_unit_options(food_data: Dict, filepath: Path) -> List[str]:
     """Check if food has adequate unit options."""
     issues = []
@@ -116,7 +155,10 @@ def validate_all_foods(foods_dir: Path, verbose: bool = False) -> Dict:
         'missing_units': [],
         'high_zero_percentage': [],
         'zero_macros': [],
-        'missing_required_macros': [],  # New critical validation
+        'missing_required_macros': [],
+        'negative_values': [],
+        'invalid_units': [],
+        'energy_inconsistency': [],
         'limited_units': [],
         'total_files': 0
     }
@@ -150,6 +192,13 @@ def validate_all_foods(foods_dir: Path, verbose: bool = False) -> Dict:
                 })
                 has_issues = True
             
+            for key, issues in (('negative_values', check_negative_values(food_data)),
+                                ('invalid_units', check_unit_options(food_data)),
+                                ('energy_inconsistency', check_energy_consistency(food_data))):
+                if issues:
+                    results[key].append({'file': filepath.name, 'name': food_name, 'issues': issues})
+                    has_issues = True
+
             # Check for zero values
             zero_count, total_count, zero_important = check_zero_values(food_data, filepath)
             zero_percentage = (zero_count / total_count * 100) if total_count > 0 else 0
@@ -164,7 +213,6 @@ def validate_all_foods(foods_dir: Path, verbose: bool = False) -> Dict:
                 })
                 has_issues = True
             
-            # Legacy check - keeping for backward compatibility
             if zero_important:
                 results['zero_macros'].append({
                     'file': filepath.name,
@@ -183,9 +231,18 @@ def validate_all_foods(foods_dir: Path, verbose: bool = False) -> Dict:
                 })
             
         except Exception as e:
-            print(f"Error processing {filepath.name}: {e}")
+            results.setdefault('unreadable', []).append({'file': filepath.name, 'name': filepath.stem,
+                                                         'issues': [str(e)]})
     
     return results
+
+
+BLOCKING = ('unreadable', 'missing_required_macros', 'missing_units', 'negative_values',
+            'invalid_units', 'energy_inconsistency')
+
+
+def blocking_count(results: Dict) -> int:
+    return sum(len(results.get(key, [])) for key in BLOCKING)
 
 
 def print_report(results: Dict):
@@ -219,9 +276,22 @@ def print_report(results: Dict):
     else:
         print("\n✓ No missing unit issues found")
     
-    # High zero percentage
+    for key, title in (('unreadable', 'UNREADABLE FILES'), ('negative_values', 'NEGATIVE VALUES'),
+                       ('invalid_units', 'INVALID UNIT OPTIONS'),
+                       ('energy_inconsistency', 'ENERGY INCONSISTENT WITH MACRONUTRIENTS')):
+        if results.get(key):
+            print(f"\n🚫 {title} ({len(results[key])} files)")
+            print("-" * 80)
+            for item in results[key]:
+                print(f"\n{item['file']} - {item['name']}")
+                for issue in item['issues']:
+                    print(f"  - {issue}")
+        else:
+            print(f"\n✓ No {title.lower()}")
+
+    # Warnings below do not block merges.
     if results['high_zero_percentage']:
-        print(f"\n⚠️  HIGH ZERO PERCENTAGE ({len(results['high_zero_percentage'])} files)")
+        print(f"\n⚠️  HIGH ZERO PERCENTAGE ({len(results['high_zero_percentage'])} files, warning only)")
         print("-" * 80)
         for item in results['high_zero_percentage']:
             print(f"\n{item['file']} - {item['name']}")
@@ -231,7 +301,7 @@ def print_report(results: Dict):
     
     # Zero macros (legacy check)
     if results['zero_macros']:
-        print(f"\n⚠️  ZERO MACRONUTRIENTS ({len(results['zero_macros'])} files)")
+        print(f"\nℹ️  ZERO MACRONUTRIENTS ({len(results['zero_macros'])} files, warning only)")
         print("-" * 80)
         for item in results['zero_macros']:
             print(f"\n{item['file']} - {item['name']}")
@@ -255,12 +325,9 @@ def print_report(results: Dict):
 
 def export_issues_json(results: Dict, output_path: Path):
     """Export issues to a JSON file for programmatic processing."""
-    issues = {
-        'missing_required_macros': results['missing_required_macros'],  # Critical blocker
-        'missing_units': results['missing_units'],
-        'high_zero_percentage': results['high_zero_percentage'],
-        'zero_macros': results['zero_macros']
-    }
+    issues = {key: results.get(key, []) for key in BLOCKING}
+    issues['warnings'] = {'high_zero_percentage': results['high_zero_percentage'],
+                          'zero_macros': results['zero_macros']}
     
     with open(output_path, 'w') as f:
         json.dump(issues, f, indent=2)
@@ -290,3 +357,8 @@ if __name__ == '__main__':
     
     if args.export:
         export_issues_json(results, args.export)
+
+    blocking = blocking_count(results)
+    if blocking:
+        print(f"\n🚫 {blocking} blocking issue(s) found")
+        exit(1)

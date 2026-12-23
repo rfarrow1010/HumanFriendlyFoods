@@ -1,0 +1,112 @@
+{
+    "name": "Lobster tail",
+    "nutrients": [
+        {
+            "name": "calories",
+            "unit": "kcal",
+            "amountPer100g": 58.8175
+        },
+        {
+            "name": "water",
+            "unit": "g",
+            "amountPer100g": 83.69
+        },
+        {
+            "name": "protein",
+            "unit": "g",
+            "amountPer100g": 12.99375
+        },
+        {
+            "name": "fat",
+            "unit": "g",
+            "amountPer100g": 0.3667
+        },
+        {
+            "name": "carbohydrates",
+            "unit": "g",
+            "amountPer100g": 0.88555
+        },
+        {
+            "name": "calcium",
+            "unit": "mg",
+            "amountPer100g": 71.64
+        },
+        {
+            "name": "iron",
+            "unit": "mg",
+            "amountPer100g": 0.1728
+        },
+        {
+            "name": "magnesium",
+            "unit": "mg",
+            "amountPer100g": 39.04
+        },
+        {
+            "name": "phosphorus",
+            "unit": "mg",
+            "amountPer100g": 174.7
+        },
+        {
+            "name": "potassium",
+            "unit": "mg",
+            "amountPer100g": 212.6
+        },
+        {
+            "name": "sodium",
+            "unit": "mg",
+            "amountPer100g": 508.8
+        },
+        {
+            "name": "zinc",
+            "unit": "mg",
+            "amountPer100g": 1.536
+        },
+        {
+            "name": "copper",
+            "unit": "mg",
+            "amountPer100g": 0.2427
+        },
+        {
+            "name": "selenium",
+            "unit": "µg",
+            "amountPer100g": 63.13
+        },
+        {
+            "name": "vitaminB12",
+            "unit": "µg",
+            "amountPer100g": 0.995
+        },
+        {
+            "name": "saturatedFat",
+            "unit": "g",
+            "amountPer100g": 0.096
+        },
+        {
+            "name": "transFat",
+            "unit": "g",
+            "amountPer100g": 0.0
+        }
+    ],
+    "unitOptions": [
+        {
+            "unitFullName": "gram",
+            "unitAbbreviation": "g",
+            "portionInGrams": 1.0
+        }
+    ],
+    "attributes": [
+        "glutenFree",
+        "lactoseIntolerant",
+        "nutFree",
+        "soyFree",
+        "eggFree",
+        "halal",
+        "protein"
+    ],
+    "annotations": [
+        "foundation"
+    ],
+    "sources": [
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Lobster, tail only, frozen, wild caught via Foundation Foods. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/2747657"
+    ]
+}

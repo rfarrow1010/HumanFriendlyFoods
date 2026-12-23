@@ -1,0 +1,141 @@
+{
+    "name": "Enoki mushroom",
+    "nutrients": [
+        {
+            "name": "calories",
+            "unit": "kcal",
+            "amountPer100g": 36.7150215
+        },
+        {
+            "name": "water",
+            "unit": "g",
+            "amountPer100g": 88.29
+        },
+        {
+            "name": "protein",
+            "unit": "g",
+            "amountPer100g": 2.416875
+        },
+        {
+            "name": "fat",
+            "unit": "g",
+            "amountPer100g": 0.245
+        },
+        {
+            "name": "carbohydrates",
+            "unit": "g",
+            "amountPer100g": 8.141425
+        },
+        {
+            "name": "fiber",
+            "unit": "g",
+            "amountPer100g": 2.945
+        },
+        {
+            "name": "calcium",
+            "unit": "mg",
+            "amountPer100g": 1.432
+        },
+        {
+            "name": "iron",
+            "unit": "mg",
+            "amountPer100g": 1.275
+        },
+        {
+            "name": "magnesium",
+            "unit": "mg",
+            "amountPer100g": 12.84
+        },
+        {
+            "name": "phosphorus",
+            "unit": "mg",
+            "amountPer100g": 84.1
+        },
+        {
+            "name": "potassium",
+            "unit": "mg",
+            "amountPer100g": 402.3
+        },
+        {
+            "name": "sodium",
+            "unit": "mg",
+            "amountPer100g": 0.4167
+        },
+        {
+            "name": "zinc",
+            "unit": "mg",
+            "amountPer100g": 0.4815
+        },
+        {
+            "name": "copper",
+            "unit": "mg",
+            "amountPer100g": 0.09342
+        },
+        {
+            "name": "selenium",
+            "unit": "µg",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "thiamin",
+            "unit": "mg",
+            "amountPer100g": 0.012
+        },
+        {
+            "name": "riboflavin",
+            "unit": "mg",
+            "amountPer100g": 0.24
+        },
+        {
+            "name": "niacin",
+            "unit": "mg",
+            "amountPer100g": 6.987
+        },
+        {
+            "name": "vitaminB6",
+            "unit": "mg",
+            "amountPer100g": 0.1188
+        },
+        {
+            "name": "vitaminD",
+            "unit": "µg",
+            "amountPer100g": 0.0
+        }
+    ],
+    "unitOptions": [
+        {
+            "unitFullName": "gram",
+            "unitAbbreviation": "g",
+            "portionInGrams": 1.0
+        },
+        {
+            "unitFullName": "cup whole",
+            "unitAbbreviation": "",
+            "portionInGrams": 64.0
+        },
+        {
+            "unitFullName": "cup sliced",
+            "unitAbbreviation": "",
+            "portionInGrams": 65.0
+        }
+    ],
+    "attributes": [
+        "vegetarian",
+        "vegan",
+        "glutenFree",
+        "lactoseIntolerant",
+        "nutFree",
+        "soyFree",
+        "eggFree",
+        "halal",
+        "kosher",
+        "vegetables"
+    ],
+    "annotations": [
+        "foundation"
+    ],
+    "sources": [
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Mushroom, enoki via Foundation Foods. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/2003600",
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Mushrooms, enoki, raw via SR Legacy (household portion weights). USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/169382"
+    ]
+}

@@ -1,0 +1,103 @@
+{
+    "name": "Top round",
+    "nutrients": [
+        {
+            "name": "calories",
+            "unit": "kcal",
+            "amountPer100g": 146.43655
+        },
+        {
+            "name": "water",
+            "unit": "g",
+            "amountPer100g": 70.88
+        },
+        {
+            "name": "protein",
+            "unit": "g",
+            "amountPer100g": 21.475
+        },
+        {
+            "name": "fat",
+            "unit": "g",
+            "amountPer100g": 5.703
+        },
+        {
+            "name": "carbohydrates",
+            "unit": "g",
+            "amountPer100g": 0.852
+        },
+        {
+            "name": "calcium",
+            "unit": "mg",
+            "amountPer100g": 4.07
+        },
+        {
+            "name": "iron",
+            "unit": "mg",
+            "amountPer100g": 1.901
+        },
+        {
+            "name": "magnesium",
+            "unit": "mg",
+            "amountPer100g": 22.08
+        },
+        {
+            "name": "phosphorus",
+            "unit": "mg",
+            "amountPer100g": 192.3
+        },
+        {
+            "name": "potassium",
+            "unit": "mg",
+            "amountPer100g": 351.5
+        },
+        {
+            "name": "sodium",
+            "unit": "mg",
+            "amountPer100g": 45.54
+        },
+        {
+            "name": "zinc",
+            "unit": "mg",
+            "amountPer100g": 3.778
+        },
+        {
+            "name": "copper",
+            "unit": "mg",
+            "amountPer100g": 0.05515
+        },
+        {
+            "name": "saturatedFat",
+            "unit": "g",
+            "amountPer100g": 1.695
+        },
+        {
+            "name": "transFat",
+            "unit": "g",
+            "amountPer100g": 0.2283
+        }
+    ],
+    "unitOptions": [
+        {
+            "unitFullName": "gram",
+            "unitAbbreviation": "g",
+            "portionInGrams": 1.0
+        }
+    ],
+    "attributes": [
+        "glutenFree",
+        "lactoseIntolerant",
+        "nutFree",
+        "soyFree",
+        "eggFree",
+        "halal",
+        "kosher",
+        "protein"
+    ],
+    "annotations": [
+        "foundation"
+    ],
+    "sources": [
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Beef, round, top round, boneless, choice, raw via Foundation Foods. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/2646173"
+    ]
+}

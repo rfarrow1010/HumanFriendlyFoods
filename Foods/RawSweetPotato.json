@@ -4,157 +4,107 @@
         {
             "name": "calories",
             "unit": "kcal",
-            "amountPer100g": 86.0
+            "amountPer100g": 77.35727375
         },
         {
             "name": "water",
             "unit": "g",
-            "amountPer100g": 77.28
+            "amountPer100g": 79.54
         },
         {
             "name": "protein",
             "unit": "g",
-            "amountPer100g": 1.57
+            "amountPer100g": 1.578125
         },
         {
             "name": "fat",
             "unit": "g",
-            "amountPer100g": 0.05
+            "amountPer100g": 0.375
         },
         {
             "name": "carbohydrates",
             "unit": "g",
-            "amountPer100g": 20.12
+            "amountPer100g": 17.327875
         },
         {
             "name": "fiber",
             "unit": "g",
-            "amountPer100g": 3.0
+            "amountPer100g": 4.441
         },
         {
             "name": "sugar",
             "unit": "g",
-            "amountPer100g": 4.18
+            "amountPer100g": 6.0588
         },
         {
             "name": "calcium",
             "unit": "mg",
-            "amountPer100g": 30.0
+            "amountPer100g": 22.33
         },
         {
             "name": "iron",
             "unit": "mg",
-            "amountPer100g": 0.61
+            "amountPer100g": 0.398
         },
         {
             "name": "magnesium",
             "unit": "mg",
-            "amountPer100g": 25.0
+            "amountPer100g": 19.14
         },
         {
             "name": "phosphorus",
             "unit": "mg",
-            "amountPer100g": 47.0
+            "amountPer100g": 36.73
         },
         {
             "name": "potassium",
             "unit": "mg",
-            "amountPer100g": 337.0
+            "amountPer100g": 486.4
         },
         {
             "name": "sodium",
             "unit": "mg",
-            "amountPer100g": 55.0
+            "amountPer100g": 0.0
         },
         {
             "name": "zinc",
             "unit": "mg",
-            "amountPer100g": 0.3
+            "amountPer100g": 0.3374
         },
         {
             "name": "copper",
             "unit": "mg",
-            "amountPer100g": 0.151
+            "amountPer100g": 0.1866
         },
         {
             "name": "selenium",
             "unit": "µg",
-            "amountPer100g": 0.6
+            "amountPer100g": 0.0
         },
         {
             "name": "vitaminC",
             "unit": "mg",
-            "amountPer100g": 2.4
+            "amountPer100g": 14.84
         },
         {
             "name": "thiamin",
             "unit": "mg",
-            "amountPer100g": 0.078
-        },
-        {
-            "name": "riboflavin",
-            "unit": "mg",
-            "amountPer100g": 0.061
+            "amountPer100g": 0.045
         },
         {
             "name": "niacin",
             "unit": "mg",
-            "amountPer100g": 0.557
-        },
-        {
-            "name": "pantothenicAcid",
-            "unit": "mg",
-            "amountPer100g": 0.8
+            "amountPer100g": 0.4325
         },
         {
             "name": "vitaminB6",
             "unit": "mg",
-            "amountPer100g": 0.209
-        },
-        {
-            "name": "folate",
-            "unit": "µg",
-            "amountPer100g": 11.0
-        },
-        {
-            "name": "choline",
-            "unit": "mg",
-            "amountPer100g": 12.3
-        },
-        {
-            "name": "vitaminB12",
-            "unit": "µg",
-            "amountPer100g": 0.0
-        },
-        {
-            "name": "vitaminA",
-            "unit": "µg",
-            "amountPer100g": 709.0
-        },
-        {
-            "name": "vitaminE",
-            "unit": "mg",
-            "amountPer100g": 0.26
-        },
-        {
-            "name": "vitaminD",
-            "unit": "µg",
-            "amountPer100g": 0.0
+            "amountPer100g": 0.1241
         },
         {
             "name": "vitaminK",
             "unit": "µg",
-            "amountPer100g": 1.8
-        },
-        {
-            "name": "saturatedFat",
-            "unit": "g",
-            "amountPer100g": 0.018
-        },
-        {
-            "name": "transFat",
-            "unit": "g",
-            "amountPer100g": 0.0
+            "amountPer100g": 0.2
         }
     ],
     "unitOptions": [
@@ -187,9 +137,10 @@
         "vegetables"
     ],
     "annotations": [
-        "srLegacy"
+        "foundation"
     ],
     "sources": [
-        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-21). Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program) via SR Legacy. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/168482"
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Sweet potatoes, orange flesh, without skin, raw via Foundation Foods. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/2346404",
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program) via SR Legacy (household portion weights). USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/168482"
     ]
 }

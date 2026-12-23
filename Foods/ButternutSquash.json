@@ -1,0 +1,116 @@
+{
+    "name": "Butternut squash",
+    "nutrients": [
+        {
+            "name": "calories",
+            "unit": "kcal",
+            "amountPer100g": 41.7165215
+        },
+        {
+            "name": "water",
+            "unit": "g",
+            "amountPer100g": 87.32
+        },
+        {
+            "name": "protein",
+            "unit": "g",
+            "amountPer100g": 1.14875
+        },
+        {
+            "name": "fat",
+            "unit": "g",
+            "amountPer100g": 0.1675
+        },
+        {
+            "name": "carbohydrates",
+            "unit": "g",
+            "amountPer100g": 10.50745
+        },
+        {
+            "name": "fiber",
+            "unit": "g",
+            "amountPer100g": 1.959
+        },
+        {
+            "name": "calcium",
+            "unit": "mg",
+            "amountPer100g": 21.74
+        },
+        {
+            "name": "iron",
+            "unit": "mg",
+            "amountPer100g": 0.2129
+        },
+        {
+            "name": "magnesium",
+            "unit": "mg",
+            "amountPer100g": 14.95
+        },
+        {
+            "name": "phosphorus",
+            "unit": "mg",
+            "amountPer100g": 26.53
+        },
+        {
+            "name": "potassium",
+            "unit": "mg",
+            "amountPer100g": 329.1
+        },
+        {
+            "name": "sodium",
+            "unit": "mg",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "zinc",
+            "unit": "mg",
+            "amountPer100g": 0.193
+        },
+        {
+            "name": "copper",
+            "unit": "mg",
+            "amountPer100g": 0.0733
+        },
+        {
+            "name": "vitaminC",
+            "unit": "mg",
+            "amountPer100g": 7.6
+        },
+        {
+            "name": "folate",
+            "unit": "µg",
+            "amountPer100g": 55.0
+        }
+    ],
+    "unitOptions": [
+        {
+            "unitFullName": "gram",
+            "unitAbbreviation": "g",
+            "portionInGrams": 1.0
+        },
+        {
+            "unitFullName": "cup, cubes",
+            "unitAbbreviation": "",
+            "portionInGrams": 140.0
+        }
+    ],
+    "attributes": [
+        "vegetarian",
+        "vegan",
+        "glutenFree",
+        "lactoseIntolerant",
+        "nutFree",
+        "soyFree",
+        "eggFree",
+        "halal",
+        "kosher",
+        "vegetables"
+    ],
+    "annotations": [
+        "foundation"
+    ],
+    "sources": [
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Squash, winter, butternut, raw via Foundation Foods. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/2685570",
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Squash, winter, butternut, raw via SR Legacy (household portion weights). USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/169295"
+    ]
+}

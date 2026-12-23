@@ -1,0 +1,119 @@
+{
+    "name": "Snapper",
+    "nutrients": [
+        {
+            "name": "calories",
+            "unit": "kcal",
+            "amountPer100g": 89.538
+        },
+        {
+            "name": "water",
+            "unit": "g",
+            "amountPer100g": 77.16
+        },
+        {
+            "name": "protein",
+            "unit": "g",
+            "amountPer100g": 20.6625
+        },
+        {
+            "name": "fat",
+            "unit": "g",
+            "amountPer100g": 0.5692
+        },
+        {
+            "name": "carbohydrates",
+            "unit": "g",
+            "amountPer100g": 0.4413
+        },
+        {
+            "name": "calcium",
+            "unit": "mg",
+            "amountPer100g": 13.91
+        },
+        {
+            "name": "iron",
+            "unit": "mg",
+            "amountPer100g": 0.201
+        },
+        {
+            "name": "magnesium",
+            "unit": "mg",
+            "amountPer100g": 27.46
+        },
+        {
+            "name": "phosphorus",
+            "unit": "mg",
+            "amountPer100g": 199.0
+        },
+        {
+            "name": "potassium",
+            "unit": "mg",
+            "amountPer100g": 348.8
+        },
+        {
+            "name": "sodium",
+            "unit": "mg",
+            "amountPer100g": 93.06
+        },
+        {
+            "name": "zinc",
+            "unit": "mg",
+            "amountPer100g": 0.3645
+        },
+        {
+            "name": "copper",
+            "unit": "mg",
+            "amountPer100g": 0.01944
+        },
+        {
+            "name": "selenium",
+            "unit": "µg",
+            "amountPer100g": 71.43
+        },
+        {
+            "name": "vitaminB12",
+            "unit": "µg",
+            "amountPer100g": 1.63
+        },
+        {
+            "name": "saturatedFat",
+            "unit": "g",
+            "amountPer100g": 0.168
+        },
+        {
+            "name": "transFat",
+            "unit": "g",
+            "amountPer100g": 0.0
+        }
+    ],
+    "unitOptions": [
+        {
+            "unitFullName": "gram",
+            "unitAbbreviation": "g",
+            "portionInGrams": 1.0
+        },
+        {
+            "unitFullName": "fillet",
+            "unitAbbreviation": "",
+            "portionInGrams": 218.0
+        }
+    ],
+    "attributes": [
+        "glutenFree",
+        "lactoseIntolerant",
+        "nutFree",
+        "soyFree",
+        "eggFree",
+        "halal",
+        "kosher",
+        "protein"
+    ],
+    "annotations": [
+        "foundation"
+    ],
+    "sources": [
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Snapper, frozen, wild caught via Foundation Foods. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/2747669",
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Fish, snapper, mixed species, raw via SR Legacy (household portion weights). USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/173698"
+    ]
+}

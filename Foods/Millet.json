@@ -1,0 +1,131 @@
+{
+    "name": "Millet",
+    "nutrients": [
+        {
+            "name": "calories",
+            "unit": "kcal",
+            "amountPer100g": 380.6064975
+        },
+        {
+            "name": "water",
+            "unit": "g",
+            "amountPer100g": 10.21
+        },
+        {
+            "name": "protein",
+            "unit": "g",
+            "amountPer100g": 10.02177
+        },
+        {
+            "name": "fat",
+            "unit": "g",
+            "amountPer100g": 4.194
+        },
+        {
+            "name": "carbohydrates",
+            "unit": "g",
+            "amountPer100g": 74.44623
+        },
+        {
+            "name": "fiber",
+            "unit": "g",
+            "amountPer100g": 2.619
+        },
+        {
+            "name": "calcium",
+            "unit": "mg",
+            "amountPer100g": 9.105
+        },
+        {
+            "name": "iron",
+            "unit": "mg",
+            "amountPer100g": 2.534
+        },
+        {
+            "name": "magnesium",
+            "unit": "mg",
+            "amountPer100g": 105.5
+        },
+        {
+            "name": "phosphorus",
+            "unit": "mg",
+            "amountPer100g": 257.9
+        },
+        {
+            "name": "potassium",
+            "unit": "mg",
+            "amountPer100g": 214.1
+        },
+        {
+            "name": "sodium",
+            "unit": "mg",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "zinc",
+            "unit": "mg",
+            "amountPer100g": 2.258
+        },
+        {
+            "name": "copper",
+            "unit": "mg",
+            "amountPer100g": 0.4883
+        },
+        {
+            "name": "selenium",
+            "unit": "µg",
+            "amountPer100g": 23.1
+        },
+        {
+            "name": "thiamin",
+            "unit": "mg",
+            "amountPer100g": 0.4113
+        },
+        {
+            "name": "riboflavin",
+            "unit": "mg",
+            "amountPer100g": 0.1363
+        },
+        {
+            "name": "niacin",
+            "unit": "mg",
+            "amountPer100g": 4.86
+        },
+        {
+            "name": "vitaminB6",
+            "unit": "mg",
+            "amountPer100g": 0.1918
+        }
+    ],
+    "unitOptions": [
+        {
+            "unitFullName": "gram",
+            "unitAbbreviation": "g",
+            "portionInGrams": 1.0
+        },
+        {
+            "unitFullName": "cup",
+            "unitAbbreviation": "",
+            "portionInGrams": 200.0
+        }
+    ],
+    "attributes": [
+        "vegetarian",
+        "vegan",
+        "glutenFree",
+        "lactoseIntolerant",
+        "nutFree",
+        "soyFree",
+        "eggFree",
+        "halal",
+        "kosher",
+        "grains"
+    ],
+    "annotations": [
+        "foundation"
+    ],
+    "sources": [
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Millet, whole grain via Foundation Foods. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/2512379",
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Millet, raw via SR Legacy (household portion weights). USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/169702"
+    ]
+}

@@ -1,9 +1,12 @@
 #!/usr/bin/env python3
-"""Reproduce v39 ingredient-coverage additions and energy corrections from USDA archives.
+"""Reproduce the SR Legacy ingredient-coverage foods and Foundation energy corrections.
 
-New foods come from the official SR Legacy CSV archive. Foundation energy values come
-from the official Foundation CSV archive, using nutrient 2048 (Atwater specific factors),
-the energy value already used by the repository's other Foundation records.
+These foods have no complete Foundation Foods record; Foundation-backed coverage lives in
+import_foundation_coverage.py. New foods come from the official SR Legacy CSV archive.
+Foundation energy values use nutrient 2048 (Atwater specific factors), the energy value
+already used by the repository's other Foundation records, read from the FDC API snapshot
+written by `import_foundation_coverage.py fetch` (USDA's 2026-10-29 Foundation CSV archive
+no longer ships its food or nutrient tables).
 """
 
 import argparse
@@ -19,7 +22,6 @@ from import_meat_variants import NUTRIENTS, REQUIRED, UNITS
 
 ROOT = Path(__file__).resolve().parent.parent
 SR_LEGACY_URL = "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip"
-FOUNDATION_URL = "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2026-10-29.zip"
 ACCESS_DATE = "2026-12-21"
 
 PLANT = ["vegetarian", "vegan", "glutenFree", "lactoseIntolerant", "nutFree", "soyFree",
@@ -49,22 +51,11 @@ FOODS = {
                "NinetyFivePercentLeanGroundBeef.json", LAND_MEAT, {}),
     "173111": ("Beef, ground, 97% lean meat / 3% fat, raw", "97% lean ground beef",
                "NinetySevenPercentLeanGroundBeef.json", LAND_MEAT, {}),
-    "168726": ('Beef, top sirloin, steak, separable lean and fat, trimmed to 1/8" fat, all grades, raw',
-               "Top sirloin steak", "TopSirloinSteak.json", LAND_MEAT, {"steak": "steak"}),
-    "169542": ('Beef, tenderloin, steak, separable lean and fat, trimmed to 1/8" fat, all grades, raw',
-               "Beef tenderloin steak", "BeefTenderloinSteak.json", LAND_MEAT, {"steak": "steak"}),
     "171206": ("Beef, chuck for stew, separable lean and fat, all grades, raw",
                "Beef stew meat", "BeefStewMeat.json", LAND_MEAT, {}),
-    "169491": ('Beef, chuck, arm pot roast, separable lean and fat, trimmed to 1/8" fat, all grades, raw',
-               "Chuck roast", "ChuckRoast.json", LAND_MEAT, {}),
     "168664": ('Beef, brisket, whole, separable lean and fat, trimmed to 1/8" fat, all grades, raw',
                "Beef brisket", "BeefBrisket.json", LAND_MEAT, {}),
-    "171745": ('Beef, round, eye of round roast, boneless, separable lean and fat, trimmed to 0" fat, all grades, raw',
-               "Eye of round roast", "EyeOfRoundRoast.json", LAND_MEAT, {"roast": "roast"}),
-    "174370": ("Lamb, ground, raw", "Ground lamb", "GroundLamb.json", LAND_MEAT, {}),
     "175290": ("Veal, ground, raw", "Ground veal", "GroundVeal.json", LAND_MEAT, {}),
-    "175293": ("Bison, ground, grass-fed, raw", "Ground bison", "GroundBison.json", LAND_MEAT,
-               {"patty (cooked from 4 oz raw)": None}),
     "167839": ("Pork, fresh, loin, top loin (chops), boneless, separable lean and fat, raw",
                "Boneless pork chop", "BonelessPorkChop.json", PORK, {"chop": "chop"}),
     "173864": ("Ham, sliced, regular (approximately 11% fat)", "Sliced ham", "SlicedHam.json",
@@ -73,53 +64,16 @@ FOODS = {
     "174493": ("Turkey, ground, 85% lean, 15% fat, raw", "85% lean ground turkey",
                "EightyFivePercentLeanGroundTurkey.json", LAND_MEAT,
                {"patty (cooked from 4 oz raw)": None}),
-    "172385": ("Chicken, broilers or fryers, thigh, meat and skin, raw", "Chicken thigh, with skin",
-               "ChickenThighWithSkin.json", LAND_MEAT, {"thigh with skin": "thigh"}),
-    "172373": ("Chicken, broilers or fryers, drumstick, meat and skin, raw", "Chicken drumstick, with skin",
-               "ChickenDrumstickWithSkin.json", LAND_MEAT,
-               {"drumstick with skin": "drumstick", "drumstick": None}),
-    "172390": ("Chicken, broilers or fryers, wing, meat and skin, raw", "Chicken wing, with skin",
-               "ChickenWingWithSkin.json", LAND_MEAT, {"piece": "wing", "package": None}),
     "172410": ("Duck, domesticated, meat only, raw", "Duck meat", "DuckMeat.json", LAND_MEAT,
                {"unit (yield from 1 lb ready-to-cook duck)": None, "duck": None}),
-    "175176": ("Fish, tilapia, raw", "Tilapia", "Tilapia.json", FISH, {"fillet": "fillet"}),
-    "174200": ("Fish, halibut, Atlantic and Pacific, raw", "Halibut", "Halibut.json", FISH,
-               {"fillet": "fillet"}),
-    "175159": ("Fish, tuna, fresh, yellowfin, raw", "Yellowfin tuna", "YellowfinTuna.json", FISH,
-               {"cubic inch, boneless": None}),
     "173717": ("Fish, trout, rainbow, farmed, raw", "Rainbow trout", "RainbowTrout.json", FISH,
                {"fillet": "fillet"}),
-    "175165": ("Fish, catfish, channel, farmed, raw", "Catfish", "Catfish.json",
-               NOT_KOSHER_SEAFOOD, {"fillet": "fillet"}),
-    "171964": ("Fish, haddock, raw", "Haddock", "Haddock.json", FISH, {"fillet": "fillet"}),
-    "171959": ("Fish, mahimahi, raw", "Mahi mahi", "MahiMahi.json", FISH, {"fillet": "fillet"}),
-    "173703": ("Fish, swordfish, raw", "Swordfish", "Swordfish.json", NOT_KOSHER_SEAFOOD,
-               {'piece (4-1/2" x 2-1/8" x 7/8")': 'piece (4-1/2" x 2-1/8" x 7/8")'}),
-    "174220": ("Mollusks, scallop, mixed species, raw", "Scallops", "Scallops.json",
-               NOT_KOSHER_SEAFOOD, {"unit 2 large or 5 small": None}),
-    "172183": ("Egg, white, raw, fresh", "Egg white", "EggWhite.json",
-               ["vegetarian", "glutenFree", "lactoseIntolerant", "nutFree", "soyFree", "halal",
-                "kosher", "protein"], {"large": "large", "cup": "cup"}),
     "167746": ("Lemons, raw, without peel", "Lemon", "Lemon.json", PLANT + ["fruits"],
                {"cup, sections": "cup, sections", 'fruit (2-1/8" dia)': 'fruit (2-1/8" dia)',
                 'fruit (2-3/8" dia)': 'fruit (2-3/8" dia)',
                 'wedge or slice (1/8 of one 2-1/8" dia lemon)': "wedge", "NLEA serving": None}),
     "167749": ("Lemon peel, raw", "Lemon peel", "LemonPeel.json", PLANT + ["fruits"],
                {"tbsp": "tbsp", "tsp": "tsp"}),
-    "169228": ("Eggplant, raw", "Eggplant", "Eggplant.json", PLANT + ["vegetables"],
-               {"cup, cubes": "cup, cubes",
-                "eggplant, unpeeled (approx 1-1/4 lb)": "eggplant, unpeeled (approx 1-1/4 lb)",
-                "eggplant, peeled (yield from 1-1/4 lb)": None}),
-    "168434": ("Mushrooms, brown, italian, or crimini, raw", "Cremini mushroom",
-               "CreminiMushroom.json", PLANT + ["vegetables"],
-               {"cup whole": "cup whole", "cup sliced": "cup sliced", "piece whole": "piece"}),
-    "168482": ("Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)",
-               "Raw sweet potato", "RawSweetPotato.json", PLANT + ["vegetables"],
-               {"cup, cubes": "cup, cubes", 'sweetpotato, 5" long': 'sweet potato, 5" long'}),
-    "169998": ("Corn, sweet, yellow, raw", "Sweet corn", "SweetCorn.json", PLANT + ["vegetables"],
-               {"cup": "cup", 'ear, large (7-3/4" to 9" long) yields': "ear, large",
-                'ear, medium (6-3/4" to 7-1/2" long) yields': "ear, medium",
-                'ear, small (5-1/2" to 6-1/2" long)': "ear, small"}),
     "170685": ("Buckwheat groats, roasted, dry", "Buckwheat groats", "BuckwheatGroats.json",
                PLANT + ["grains"], {"cup": "cup"}),
     "170931": ("Spices, pepper, black", "Black pepper", "BlackPepper.json", PLANT,
@@ -128,6 +82,15 @@ FOODS = {
                {"tsp": "tsp", "tbsp": "tbsp"}),
     "169997": ("Coriander (cilantro) leaves, raw", "Cilantro", "Cilantro.json",
                PLANT + ["vegetables"], {"cup": "cup", "sprigs": "sprig"}),
+    "174700": ('Beef, ribeye cap steak, boneless, separable lean only, trimmed to 0" fat, select, raw',
+               "Ribeye cap steak, select, lean only", "RibeyeCapSteakSelectLeanOnly.json", LAND_MEAT,
+               {"steak": "steak"}),
+    "169298": ("Squash, winter, spaghetti, raw", "Spaghetti squash", "SpaghettiSquash.json",
+               PLANT + ["vegetables"], {"cup, cubes": "cup, cubes"}),
+    "170499": ("Shallots, raw", "Shallots", "Shallots.json", PLANT + ["vegetables"],
+               {"tbsp chopped": "tbsp chopped"}),
+    "169979": ("Cabbage, chinese (pe-tsai), raw", "Napa cabbage", "NapaCabbage.json",
+               PLANT + ["vegetables"], {"cup, shredded": "cup, shredded"}),
 }
 
 FOUNDATION_ENERGY = {
@@ -228,14 +191,19 @@ def generate(sr_legacy_archive, foods_dir):
     return generated
 
 
-def foundation_energy(foundation_archive):
-    wanted = set(FOUNDATION_ENERGY.values())
-    with zipfile.ZipFile(foundation_archive) as archive:
-        energy = {row["fdc_id"]: float(row["amount"]) for row in table(archive, "food_nutrient")
-                  if row["fdc_id"] in wanted and row["nutrient_id"] == "2048"}
-    missing = wanted - energy.keys()
+def foundation_energy(snapshot):
+    """Atwater-specific energy (nutrient number 958, id 2048) from an FDC API snapshot."""
+    wanted = {int(fdc_id) for fdc_id in FOUNDATION_ENERGY.values()}
+    foods = json.loads(Path(snapshot).read_text(encoding="utf-8"))
+    energy = {}
+    for food in foods:
+        if food["fdcId"] in wanted:
+            for item in food["foodNutrients"]:
+                if item["nutrient"]["number"] == "958" and item.get("amount") is not None:
+                    energy[str(food["fdcId"])] = float(item["amount"])
+    missing = {str(fdc_id) for fdc_id in wanted} - energy.keys()
     if missing:
-        raise ValueError(f"Foundation archive lacks Atwater-specific energy for {sorted(missing)}")
+        raise ValueError(f"Snapshot lacks Atwater-specific energy for {sorted(missing)}")
     return energy
 
 
@@ -259,14 +227,7 @@ def corrected_existing(foods_dir, energy):
     return corrected
 
 
-if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("sr_legacy", type=Path, help=f"Official SR Legacy CSV ZIP: {SR_LEGACY_URL}")
-    parser.add_argument("foundation", type=Path, help=f"Official Foundation CSV ZIP: {FOUNDATION_URL}")
-    args = parser.parse_args()
-    foods_dir = ROOT / "Foods"
-    changed = generate(args.sr_legacy, foods_dir)
-    changed.update(corrected_existing(foods_dir, foundation_energy(args.foundation)))
+def write_foods(foods_dir, changed):
     for filename, food in sorted(changed.items()):
         path = foods_dir / filename
         # Preserve the historical files' lack of a trailing newline.
@@ -275,3 +236,15 @@ if __name__ == "__main__":
         escaped = b"\\u00b5" in original
         path.write_text(json.dumps(food, ensure_ascii=escaped, indent=4) + newline, encoding="utf-8")
         print(f"Foods/{filename}: {food['name']}")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("sr_legacy", type=Path, help=f"Official SR Legacy CSV ZIP: {SR_LEGACY_URL}")
+    parser.add_argument("snapshot", type=Path,
+                        help="FDC API snapshot written by `import_foundation_coverage.py fetch`")
+    args = parser.parse_args()
+    foods_dir = ROOT / "Foods"
+    changed = generate(args.sr_legacy, foods_dir)
+    changed.update(corrected_existing(foods_dir, foundation_energy(args.snapshot)))
+    write_foods(foods_dir, changed)

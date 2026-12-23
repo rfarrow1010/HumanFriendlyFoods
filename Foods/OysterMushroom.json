@@ -1,0 +1,151 @@
+{
+    "name": "Oyster mushroom",
+    "nutrients": [
+        {
+            "name": "calories",
+            "unit": "kcal",
+            "amountPer100g": 33.31965
+        },
+        {
+            "name": "water",
+            "unit": "g",
+            "amountPer100g": 89.24
+        },
+        {
+            "name": "protein",
+            "unit": "g",
+            "amountPer100g": 2.89875
+        },
+        {
+            "name": "fat",
+            "unit": "g",
+            "amountPer100g": 0.1875
+        },
+        {
+            "name": "carbohydrates",
+            "unit": "g",
+            "amountPer100g": 6.94125
+        },
+        {
+            "name": "fiber",
+            "unit": "g",
+            "amountPer100g": 2.85
+        },
+        {
+            "name": "calcium",
+            "unit": "mg",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "iron",
+            "unit": "mg",
+            "amountPer100g": 0.6981
+        },
+        {
+            "name": "magnesium",
+            "unit": "mg",
+            "amountPer100g": 13.91
+        },
+        {
+            "name": "phosphorus",
+            "unit": "mg",
+            "amountPer100g": 86.24
+        },
+        {
+            "name": "potassium",
+            "unit": "mg",
+            "amountPer100g": 281.6
+        },
+        {
+            "name": "sodium",
+            "unit": "mg",
+            "amountPer100g": 1.128
+        },
+        {
+            "name": "zinc",
+            "unit": "mg",
+            "amountPer100g": 0.6843
+        },
+        {
+            "name": "copper",
+            "unit": "mg",
+            "amountPer100g": 0.1064
+        },
+        {
+            "name": "selenium",
+            "unit": "µg",
+            "amountPer100g": 1.379
+        },
+        {
+            "name": "thiamin",
+            "unit": "mg",
+            "amountPer100g": 0.07
+        },
+        {
+            "name": "riboflavin",
+            "unit": "mg",
+            "amountPer100g": 0.2438
+        },
+        {
+            "name": "niacin",
+            "unit": "mg",
+            "amountPer100g": 5.751
+        },
+        {
+            "name": "vitaminB6",
+            "unit": "mg",
+            "amountPer100g": 0.09888
+        },
+        {
+            "name": "folate",
+            "unit": "µg",
+            "amountPer100g": 63.14
+        },
+        {
+            "name": "vitaminD",
+            "unit": "µg",
+            "amountPer100g": 0.0406
+        }
+    ],
+    "unitOptions": [
+        {
+            "unitFullName": "gram",
+            "unitAbbreviation": "g",
+            "portionInGrams": 1.0
+        },
+        {
+            "unitFullName": "large",
+            "unitAbbreviation": "",
+            "portionInGrams": 148.0
+        },
+        {
+            "unitFullName": "small",
+            "unitAbbreviation": "",
+            "portionInGrams": 15.0
+        },
+        {
+            "unitFullName": "cup sliced",
+            "unitAbbreviation": "",
+            "portionInGrams": 86.0
+        }
+    ],
+    "attributes": [
+        "vegetarian",
+        "vegan",
+        "glutenFree",
+        "lactoseIntolerant",
+        "nutFree",
+        "soyFree",
+        "eggFree",
+        "halal",
+        "kosher",
+        "vegetables"
+    ],
+    "annotations": [
+        "foundation"
+    ],
+    "sources": [
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Mushroom, oyster via Foundation Foods. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/1999627",
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Mushrooms, oyster, raw via SR Legacy (household portion weights). USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/168580"
+    ]
+}

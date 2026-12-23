@@ -4,147 +4,67 @@
         {
             "name": "calories",
             "unit": "kcal",
-            "amountPer100g": 146.0
+            "amountPer100g": 164.411779
         },
         {
             "name": "water",
             "unit": "g",
-            "amountPer100g": 71.59
+            "amountPer100g": 70.44
         },
         {
             "name": "protein",
             "unit": "g",
-            "amountPer100g": 20.23
+            "amountPer100g": 19.88125
         },
         {
             "name": "fat",
             "unit": "g",
-            "amountPer100g": 7.21
+            "amountPer100g": 8.88
         },
         {
             "name": "carbohydrates",
-            "unit": "g",
-            "amountPer100g": 0.05
-        },
-        {
-            "name": "fiber",
-            "unit": "g",
-            "amountPer100g": 0.0
-        },
-        {
-            "name": "sugar",
             "unit": "g",
             "amountPer100g": 0.0
         },
         {
             "name": "calcium",
             "unit": "mg",
-            "amountPer100g": 11.0
+            "amountPer100g": 6.827
         },
         {
             "name": "iron",
             "unit": "mg",
-            "amountPer100g": 2.78
+            "amountPer100g": 2.168
         },
         {
             "name": "magnesium",
             "unit": "mg",
-            "amountPer100g": 21.0
+            "amountPer100g": 18.47
         },
         {
             "name": "phosphorus",
             "unit": "mg",
-            "amountPer100g": 194.0
+            "amountPer100g": 165.6
         },
         {
             "name": "potassium",
             "unit": "mg",
-            "amountPer100g": 328.0
+            "amountPer100g": 301.1
         },
         {
             "name": "sodium",
             "unit": "mg",
-            "amountPer100g": 70.0
+            "amountPer100g": 55.7
         },
         {
             "name": "zinc",
             "unit": "mg",
-            "amountPer100g": 4.59
+            "amountPer100g": 3.763
         },
         {
             "name": "copper",
             "unit": "mg",
-            "amountPer100g": 0.14
-        },
-        {
-            "name": "selenium",
-            "unit": "µg",
-            "amountPer100g": 20.0
-        },
-        {
-            "name": "vitaminC",
-            "unit": "mg",
-            "amountPer100g": 0.0
-        },
-        {
-            "name": "thiamin",
-            "unit": "mg",
-            "amountPer100g": 0.141
-        },
-        {
-            "name": "riboflavin",
-            "unit": "mg",
-            "amountPer100g": 0.246
-        },
-        {
-            "name": "niacin",
-            "unit": "mg",
-            "amountPer100g": 5.322
-        },
-        {
-            "name": "vitaminB6",
-            "unit": "mg",
-            "amountPer100g": 0.383
-        },
-        {
-            "name": "folate",
-            "unit": "µg",
-            "amountPer100g": 12.0
-        },
-        {
-            "name": "choline",
-            "unit": "mg",
-            "amountPer100g": 85.8
-        },
-        {
-            "name": "vitaminB12",
-            "unit": "µg",
-            "amountPer100g": 1.94
-        },
-        {
-            "name": "vitaminA",
-            "unit": "µg",
-            "amountPer100g": 0.0
-        },
-        {
-            "name": "vitaminE",
-            "unit": "mg",
-            "amountPer100g": 0.19
-        },
-        {
-            "name": "vitaminD",
-            "unit": "µg",
-            "amountPer100g": 0.0
-        },
-        {
-            "name": "vitaminK",
-            "unit": "µg",
-            "amountPer100g": 1.2
-        },
-        {
-            "name": "saturatedFat",
-            "unit": "g",
-            "amountPer100g": 2.917
+            "amountPer100g": 0.07822
         }
     ],
     "unitOptions": [
@@ -165,9 +85,9 @@
         "protein"
     ],
     "annotations": [
-        "srLegacy"
+        "foundation"
     ],
     "sources": [
-        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-21). Bison, ground, grass-fed, raw via SR Legacy. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/175293"
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Bison, ground, raw via Foundation Foods. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/2727571"
     ]
 }

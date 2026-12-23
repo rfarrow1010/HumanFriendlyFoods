@@ -32,11 +32,6 @@
             "amountPer100g": 1.071
         },
         {
-            "name": "sugar",
-            "unit": "g",
-            "amountPer100g": 0.0
-        },
-        {
             "name": "calcium",
             "unit": "mg",
             "amountPer100g": 6.686
@@ -82,11 +77,6 @@
             "amountPer100g": 0.0
         },
         {
-            "name": "fluoride",
-            "unit": "µg",
-            "amountPer100g": 0.0
-        },
-        {
             "name": "vitaminC",
             "unit": "mg",
             "amountPer100g": 138.8
@@ -107,11 +97,6 @@
             "amountPer100g": 0.91
         },
         {
-            "name": "pantothenicAcid",
-            "unit": "mg",
-            "amountPer100g": 0.0
-        },
-        {
             "name": "vitaminB6",
             "unit": "mg",
             "amountPer100g": 0.2918
@@ -120,51 +105,6 @@
             "name": "folate",
             "unit": "µg",
             "amountPer100g": 41.63
-        },
-        {
-            "name": "choline",
-            "unit": "mg",
-            "amountPer100g": 0.0
-        },
-        {
-            "name": "vitaminB12",
-            "unit": "µg",
-            "amountPer100g": 0.0
-        },
-        {
-            "name": "vitaminA",
-            "unit": "µg",
-            "amountPer100g": 0.0
-        },
-        {
-            "name": "vitaminE",
-            "unit": "mg",
-            "amountPer100g": 0.0
-        },
-        {
-            "name": "vitaminD",
-            "unit": "µg",
-            "amountPer100g": 0.0
-        },
-        {
-            "name": "vitaminK",
-            "unit": "µg",
-            "amountPer100g": 0.0
-        },
-        {
-            "name": "saturatedFat",
-            "unit": "g",
-            "amountPer100g": 0.0
-        },
-        {
-            "name": "transFat",
-            "unit": "g",
-            "amountPer100g": 0.0
-        },
-        {
-            "name": "alphaLinolenicAcid",
-            "unit": "g",
-            "amountPer100g": 0.0
         }
     ],
     "unitOptions": [

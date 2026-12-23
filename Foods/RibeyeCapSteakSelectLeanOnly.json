@@ -1,0 +1,173 @@
+{
+    "name": "Ribeye cap steak, select, lean only",
+    "nutrients": [
+        {
+            "name": "calories",
+            "unit": "kcal",
+            "amountPer100g": 169.0
+        },
+        {
+            "name": "water",
+            "unit": "g",
+            "amountPer100g": 68.53
+        },
+        {
+            "name": "protein",
+            "unit": "g",
+            "amountPer100g": 20.05
+        },
+        {
+            "name": "fat",
+            "unit": "g",
+            "amountPer100g": 9.39
+        },
+        {
+            "name": "carbohydrates",
+            "unit": "g",
+            "amountPer100g": 1.15
+        },
+        {
+            "name": "fiber",
+            "unit": "g",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "sugar",
+            "unit": "g",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "calcium",
+            "unit": "mg",
+            "amountPer100g": 7.0
+        },
+        {
+            "name": "iron",
+            "unit": "mg",
+            "amountPer100g": 2.95
+        },
+        {
+            "name": "magnesium",
+            "unit": "mg",
+            "amountPer100g": 25.0
+        },
+        {
+            "name": "phosphorus",
+            "unit": "mg",
+            "amountPer100g": 223.0
+        },
+        {
+            "name": "potassium",
+            "unit": "mg",
+            "amountPer100g": 365.0
+        },
+        {
+            "name": "sodium",
+            "unit": "mg",
+            "amountPer100g": 84.0
+        },
+        {
+            "name": "zinc",
+            "unit": "mg",
+            "amountPer100g": 8.42
+        },
+        {
+            "name": "copper",
+            "unit": "mg",
+            "amountPer100g": 0.131
+        },
+        {
+            "name": "selenium",
+            "unit": "µg",
+            "amountPer100g": 25.2
+        },
+        {
+            "name": "vitaminC",
+            "unit": "mg",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "thiamin",
+            "unit": "mg",
+            "amountPer100g": 0.145
+        },
+        {
+            "name": "riboflavin",
+            "unit": "mg",
+            "amountPer100g": 0.267
+        },
+        {
+            "name": "niacin",
+            "unit": "mg",
+            "amountPer100g": 3.62
+        },
+        {
+            "name": "vitaminB6",
+            "unit": "mg",
+            "amountPer100g": 0.37
+        },
+        {
+            "name": "folate",
+            "unit": "µg",
+            "amountPer100g": 3.0
+        },
+        {
+            "name": "vitaminB12",
+            "unit": "µg",
+            "amountPer100g": 2.57
+        },
+        {
+            "name": "vitaminA",
+            "unit": "µg",
+            "amountPer100g": 2.0
+        },
+        {
+            "name": "vitaminD",
+            "unit": "µg",
+            "amountPer100g": 0.1
+        },
+        {
+            "name": "vitaminK",
+            "unit": "µg",
+            "amountPer100g": 1.5
+        },
+        {
+            "name": "saturatedFat",
+            "unit": "g",
+            "amountPer100g": 3.626
+        },
+        {
+            "name": "transFat",
+            "unit": "g",
+            "amountPer100g": 0.405
+        }
+    ],
+    "unitOptions": [
+        {
+            "unitFullName": "gram",
+            "unitAbbreviation": "g",
+            "portionInGrams": 1.0
+        },
+        {
+            "unitFullName": "steak",
+            "unitAbbreviation": "",
+            "portionInGrams": 267.0
+        }
+    ],
+    "attributes": [
+        "glutenFree",
+        "lactoseIntolerant",
+        "nutFree",
+        "soyFree",
+        "eggFree",
+        "halal",
+        "kosher",
+        "protein"
+    ],
+    "annotations": [
+        "srLegacy"
+    ],
+    "sources": [
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-21). Beef, ribeye cap steak, boneless, separable lean only, trimmed to 0\" fat, select, raw via SR Legacy. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/174700"
+    ]
+}

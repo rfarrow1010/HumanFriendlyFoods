@@ -4,147 +4,67 @@
         {
             "name": "calories",
             "unit": "kcal",
-            "amountPer100g": 247.0
+            "amountPer100g": 149.001
         },
         {
             "name": "water",
             "unit": "g",
-            "amountPer100g": 61.52
+            "amountPer100g": 71.21
         },
         {
             "name": "protein",
             "unit": "g",
-            "amountPer100g": 19.61
+            "amountPer100g": 21.09375
         },
         {
             "name": "fat",
             "unit": "g",
-            "amountPer100g": 18.16
+            "amountPer100g": 6.456
         },
         {
             "name": "carbohydrates",
             "unit": "g",
-            "amountPer100g": 0.0
-        },
-        {
-            "name": "fiber",
-            "unit": "g",
-            "amountPer100g": 0.0
-        },
-        {
-            "name": "sugar",
-            "unit": "g",
-            "amountPer100g": 0.0
+            "amountPer100g": 0.18025
         },
         {
             "name": "calcium",
             "unit": "mg",
-            "amountPer100g": 23.0
+            "amountPer100g": 4.089
         },
         {
             "name": "iron",
             "unit": "mg",
-            "amountPer100g": 1.42
+            "amountPer100g": 2.53
         },
         {
             "name": "magnesium",
             "unit": "mg",
-            "amountPer100g": 20.0
+            "amountPer100g": 21.98
         },
         {
             "name": "phosphorus",
             "unit": "mg",
-            "amountPer100g": 180.0
+            "amountPer100g": 189.7
         },
         {
             "name": "potassium",
             "unit": "mg",
-            "amountPer100g": 302.0
+            "amountPer100g": 344.7
         },
         {
             "name": "sodium",
             "unit": "mg",
-            "amountPer100g": 50.0
+            "amountPer100g": 44.85
         },
         {
             "name": "zinc",
             "unit": "mg",
-            "amountPer100g": 3.41
+            "amountPer100g": 3.225
         },
         {
             "name": "copper",
             "unit": "mg",
-            "amountPer100g": 0.067
-        },
-        {
-            "name": "selenium",
-            "unit": "µg",
-            "amountPer100g": 22.0
-        },
-        {
-            "name": "vitaminC",
-            "unit": "mg",
-            "amountPer100g": 0.0
-        },
-        {
-            "name": "thiamin",
-            "unit": "mg",
-            "amountPer100g": 0.061
-        },
-        {
-            "name": "riboflavin",
-            "unit": "mg",
-            "amountPer100g": 0.095
-        },
-        {
-            "name": "niacin",
-            "unit": "mg",
-            "amountPer100g": 5.782
-        },
-        {
-            "name": "pantothenicAcid",
-            "unit": "mg",
-            "amountPer100g": 0.56
-        },
-        {
-            "name": "vitaminB6",
-            "unit": "mg",
-            "amountPer100g": 0.535
-        },
-        {
-            "name": "folate",
-            "unit": "µg",
-            "amountPer100g": 11.0
-        },
-        {
-            "name": "choline",
-            "unit": "mg",
-            "amountPer100g": 81.9
-        },
-        {
-            "name": "vitaminB12",
-            "unit": "µg",
-            "amountPer100g": 1.01
-        },
-        {
-            "name": "vitaminA",
-            "unit": "µg",
-            "amountPer100g": 0.0
-        },
-        {
-            "name": "vitaminE",
-            "unit": "mg",
-            "amountPer100g": 0.41
-        },
-        {
-            "name": "vitaminK",
-            "unit": "µg",
-            "amountPer100g": 1.6
-        },
-        {
-            "name": "saturatedFat",
-            "unit": "g",
-            "amountPer100g": 8.41
+            "amountPer100g": 0.1046
         }
     ],
     "unitOptions": [
@@ -170,9 +90,10 @@
         "protein"
     ],
     "annotations": [
-        "srLegacy"
+        "foundation"
     ],
     "sources": [
-        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-21). Beef, tenderloin, steak, separable lean and fat, trimmed to 1/8\" fat, all grades, raw via SR Legacy. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/169542"
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Beef, tenderloin steak, raw via Foundation Foods. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/2727573",
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Beef, tenderloin, steak, separable lean and fat, trimmed to 1/8\" fat, all grades, raw via SR Legacy (household portion weights). USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/169542"
     ]
 }

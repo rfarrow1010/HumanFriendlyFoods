@@ -1,0 +1,199 @@
+{
+    "name": "Swiss cheese",
+    "nutrients": [
+        {
+            "name": "calories",
+            "unit": "kcal",
+            "amountPer100g": 393.0
+        },
+        {
+            "name": "water",
+            "unit": "g",
+            "amountPer100g": 37.6
+        },
+        {
+            "name": "protein",
+            "unit": "g",
+            "amountPer100g": 27.0
+        },
+        {
+            "name": "fat",
+            "unit": "g",
+            "amountPer100g": 31.0
+        },
+        {
+            "name": "carbohydrates",
+            "unit": "g",
+            "amountPer100g": 1.44
+        },
+        {
+            "name": "sugar",
+            "unit": "g",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "calcium",
+            "unit": "mg",
+            "amountPer100g": 890.0
+        },
+        {
+            "name": "iron",
+            "unit": "mg",
+            "amountPer100g": 0.13
+        },
+        {
+            "name": "magnesium",
+            "unit": "mg",
+            "amountPer100g": 33.4
+        },
+        {
+            "name": "phosphorus",
+            "unit": "mg",
+            "amountPer100g": 574.0
+        },
+        {
+            "name": "potassium",
+            "unit": "mg",
+            "amountPer100g": 71.0
+        },
+        {
+            "name": "sodium",
+            "unit": "mg",
+            "amountPer100g": 185.0
+        },
+        {
+            "name": "zinc",
+            "unit": "mg",
+            "amountPer100g": 4.37
+        },
+        {
+            "name": "copper",
+            "unit": "mg",
+            "amountPer100g": 0.047
+        },
+        {
+            "name": "selenium",
+            "unit": "µg",
+            "amountPer100g": 30.1
+        },
+        {
+            "name": "thiamin",
+            "unit": "mg",
+            "amountPer100g": 0.011
+        },
+        {
+            "name": "riboflavin",
+            "unit": "mg",
+            "amountPer100g": 0.303
+        },
+        {
+            "name": "niacin",
+            "unit": "mg",
+            "amountPer100g": 0.06
+        },
+        {
+            "name": "pantothenicAcid",
+            "unit": "mg",
+            "amountPer100g": 0.352
+        },
+        {
+            "name": "vitaminB6",
+            "unit": "mg",
+            "amountPer100g": 0.07
+        },
+        {
+            "name": "folate",
+            "unit": "µg",
+            "amountPer100g": 9.0
+        },
+        {
+            "name": "choline",
+            "unit": "mg",
+            "amountPer100g": 13.8
+        },
+        {
+            "name": "vitaminB12",
+            "unit": "µg",
+            "amountPer100g": 3.02
+        },
+        {
+            "name": "vitaminA",
+            "unit": "µg",
+            "amountPer100g": 292.0
+        },
+        {
+            "name": "vitaminE",
+            "unit": "mg",
+            "amountPer100g": 0.6
+        },
+        {
+            "name": "vitaminD",
+            "unit": "µg",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "vitaminK",
+            "unit": "µg",
+            "amountPer100g": 1.4
+        },
+        {
+            "name": "saturatedFat",
+            "unit": "g",
+            "amountPer100g": 18.2
+        },
+        {
+            "name": "transFat",
+            "unit": "g",
+            "amountPer100g": 0.993
+        },
+        {
+            "name": "alphaLinolenicAcid",
+            "unit": "g",
+            "amountPer100g": 0.125
+        }
+    ],
+    "unitOptions": [
+        {
+            "unitFullName": "gram",
+            "unitAbbreviation": "g",
+            "portionInGrams": 1.0
+        },
+        {
+            "unitFullName": "slice",
+            "unitAbbreviation": "",
+            "portionInGrams": 21.9
+        },
+        {
+            "unitFullName": "thin slice",
+            "unitAbbreviation": "",
+            "portionInGrams": 10.9
+        },
+        {
+            "unitFullName": "cup, diced",
+            "unitAbbreviation": "",
+            "portionInGrams": 132.0
+        },
+        {
+            "unitFullName": "cup, shredded",
+            "unitAbbreviation": "",
+            "portionInGrams": 108.0
+        }
+    ],
+    "attributes": [
+        "vegetarian",
+        "glutenFree",
+        "nutFree",
+        "soyFree",
+        "eggFree",
+        "halal",
+        "kosher",
+        "dairy"
+    ],
+    "annotations": [
+        "foundation"
+    ],
+    "sources": [
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Cheese, swiss via Foundation Foods. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/746767",
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Cheese, swiss via SR Legacy (household portion weights). USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/171251"
+    ]
+}

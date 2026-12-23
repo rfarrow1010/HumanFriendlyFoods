@@ -4,152 +4,37 @@
         {
             "name": "calories",
             "unit": "kcal",
-            "amountPer100g": 52.0
+            "amountPer100g": 55.0
         },
         {
             "name": "water",
             "unit": "g",
-            "amountPer100g": 87.57
+            "amountPer100g": 86.3
         },
         {
             "name": "protein",
             "unit": "g",
-            "amountPer100g": 10.9
+            "amountPer100g": 10.7
         },
         {
             "name": "fat",
             "unit": "g",
-            "amountPer100g": 0.17
+            "amountPer100g": 0.0
         },
         {
             "name": "carbohydrates",
             "unit": "g",
-            "amountPer100g": 0.73
-        },
-        {
-            "name": "fiber",
-            "unit": "g",
-            "amountPer100g": 0.0
-        },
-        {
-            "name": "sugar",
-            "unit": "g",
-            "amountPer100g": 0.71
-        },
-        {
-            "name": "calcium",
-            "unit": "mg",
-            "amountPer100g": 7.0
-        },
-        {
-            "name": "iron",
-            "unit": "mg",
-            "amountPer100g": 0.08
-        },
-        {
-            "name": "magnesium",
-            "unit": "mg",
-            "amountPer100g": 11.0
-        },
-        {
-            "name": "phosphorus",
-            "unit": "mg",
-            "amountPer100g": 15.0
-        },
-        {
-            "name": "potassium",
-            "unit": "mg",
-            "amountPer100g": 163.0
-        },
-        {
-            "name": "sodium",
-            "unit": "mg",
-            "amountPer100g": 166.0
-        },
-        {
-            "name": "zinc",
-            "unit": "mg",
-            "amountPer100g": 0.03
-        },
-        {
-            "name": "copper",
-            "unit": "mg",
-            "amountPer100g": 0.023
+            "amountPer100g": 2.36
         },
         {
             "name": "selenium",
             "unit": "µg",
-            "amountPer100g": 20.0
-        },
-        {
-            "name": "vitaminC",
-            "unit": "mg",
-            "amountPer100g": 0.0
-        },
-        {
-            "name": "thiamin",
-            "unit": "mg",
-            "amountPer100g": 0.004
+            "amountPer100g": 17.9
         },
         {
             "name": "riboflavin",
             "unit": "mg",
-            "amountPer100g": 0.439
-        },
-        {
-            "name": "niacin",
-            "unit": "mg",
-            "amountPer100g": 0.105
-        },
-        {
-            "name": "pantothenicAcid",
-            "unit": "mg",
-            "amountPer100g": 0.19
-        },
-        {
-            "name": "vitaminB6",
-            "unit": "mg",
-            "amountPer100g": 0.005
-        },
-        {
-            "name": "folate",
-            "unit": "µg",
-            "amountPer100g": 4.0
-        },
-        {
-            "name": "choline",
-            "unit": "mg",
-            "amountPer100g": 1.1
-        },
-        {
-            "name": "vitaminB12",
-            "unit": "µg",
-            "amountPer100g": 0.09
-        },
-        {
-            "name": "vitaminA",
-            "unit": "µg",
-            "amountPer100g": 0.0
-        },
-        {
-            "name": "vitaminE",
-            "unit": "mg",
-            "amountPer100g": 0.0
-        },
-        {
-            "name": "vitaminD",
-            "unit": "µg",
-            "amountPer100g": 0.0
-        },
-        {
-            "name": "vitaminK",
-            "unit": "µg",
-            "amountPer100g": 0.0
-        },
-        {
-            "name": "saturatedFat",
-            "unit": "g",
-            "amountPer100g": 0.0
+            "amountPer100g": 0.391
         }
     ],
     "unitOptions": [
@@ -180,9 +65,10 @@
         "protein"
     ],
     "annotations": [
-        "srLegacy"
+        "foundation"
     ],
     "sources": [
-        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-21). Egg, white, raw, fresh via SR Legacy. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/172183"
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Eggs, Grade A, Large, egg white via Foundation Foods. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/747997",
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Egg, white, raw, fresh via SR Legacy (household portion weights). USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/172183"
     ]
 }

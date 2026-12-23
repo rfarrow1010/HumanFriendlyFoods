@@ -1,0 +1,119 @@
+{
+    "name": "Monterey Jack cheese",
+    "nutrients": [
+        {
+            "name": "calories",
+            "unit": "kcal",
+            "amountPer100g": 390.73759
+        },
+        {
+            "name": "water",
+            "unit": "g",
+            "amountPer100g": 39.18
+        },
+        {
+            "name": "protein",
+            "unit": "g",
+            "amountPer100g": 22.6171
+        },
+        {
+            "name": "fat",
+            "unit": "g",
+            "amountPer100g": 32.63
+        },
+        {
+            "name": "carbohydrates",
+            "unit": "g",
+            "amountPer100g": 1.8979
+        },
+        {
+            "name": "calcium",
+            "unit": "mg",
+            "amountPer100g": 714.6
+        },
+        {
+            "name": "iron",
+            "unit": "mg",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "magnesium",
+            "unit": "mg",
+            "amountPer100g": 29.6
+        },
+        {
+            "name": "phosphorus",
+            "unit": "mg",
+            "amountPer100g": 470.9
+        },
+        {
+            "name": "potassium",
+            "unit": "mg",
+            "amountPer100g": 82.94
+        },
+        {
+            "name": "sodium",
+            "unit": "mg",
+            "amountPer100g": 662.2
+        },
+        {
+            "name": "zinc",
+            "unit": "mg",
+            "amountPer100g": 3.785
+        },
+        {
+            "name": "copper",
+            "unit": "mg",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "vitaminD",
+            "unit": "µg",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "saturatedFat",
+            "unit": "g",
+            "amountPer100g": 19.16
+        }
+    ],
+    "unitOptions": [
+        {
+            "unitFullName": "gram",
+            "unitAbbreviation": "g",
+            "portionInGrams": 1.0
+        },
+        {
+            "unitFullName": "cup, diced",
+            "unitAbbreviation": "",
+            "portionInGrams": 132.0
+        },
+        {
+            "unitFullName": "cup, shredded",
+            "unitAbbreviation": "",
+            "portionInGrams": 113.0
+        },
+        {
+            "unitFullName": "slice",
+            "unitAbbreviation": "",
+            "portionInGrams": 28.0
+        }
+    ],
+    "attributes": [
+        "vegetarian",
+        "glutenFree",
+        "nutFree",
+        "soyFree",
+        "eggFree",
+        "halal",
+        "kosher",
+        "dairy"
+    ],
+    "annotations": [
+        "foundation"
+    ],
+    "sources": [
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Cheese, monterey jack, solid via Foundation Foods. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/2647438",
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Cheese, monterey via SR Legacy (household portion weights). USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/170844"
+    ]
+}

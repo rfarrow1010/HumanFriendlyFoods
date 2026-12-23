@@ -1,0 +1,120 @@
+{
+    "name": "Bulgur",
+    "nutrients": [
+        {
+            "name": "calories",
+            "unit": "kcal",
+            "amountPer100g": 349.3017225
+        },
+        {
+            "name": "water",
+            "unit": "g",
+            "amountPer100g": 8.485
+        },
+        {
+            "name": "protein",
+            "unit": "g",
+            "amountPer100g": 11.75625
+        },
+        {
+            "name": "fat",
+            "unit": "g",
+            "amountPer100g": 2.421
+        },
+        {
+            "name": "carbohydrates",
+            "unit": "g",
+            "amountPer100g": 75.88175
+        },
+        {
+            "name": "fiber",
+            "unit": "g",
+            "amountPer100g": 11.72
+        },
+        {
+            "name": "calcium",
+            "unit": "mg",
+            "amountPer100g": 34.11
+        },
+        {
+            "name": "iron",
+            "unit": "mg",
+            "amountPer100g": 2.625
+        },
+        {
+            "name": "magnesium",
+            "unit": "mg",
+            "amountPer100g": 118.9
+        },
+        {
+            "name": "phosphorus",
+            "unit": "mg",
+            "amountPer100g": 312.1
+        },
+        {
+            "name": "potassium",
+            "unit": "mg",
+            "amountPer100g": 358.3
+        },
+        {
+            "name": "sodium",
+            "unit": "mg",
+            "amountPer100g": 2.18
+        },
+        {
+            "name": "zinc",
+            "unit": "mg",
+            "amountPer100g": 2.149
+        },
+        {
+            "name": "copper",
+            "unit": "mg",
+            "amountPer100g": 0.3774
+        },
+        {
+            "name": "thiamin",
+            "unit": "mg",
+            "amountPer100g": 0.2263
+        },
+        {
+            "name": "niacin",
+            "unit": "mg",
+            "amountPer100g": 5.18
+        },
+        {
+            "name": "vitaminB6",
+            "unit": "mg",
+            "amountPer100g": 0.2228
+        }
+    ],
+    "unitOptions": [
+        {
+            "unitFullName": "gram",
+            "unitAbbreviation": "g",
+            "portionInGrams": 1.0
+        },
+        {
+            "unitFullName": "cup",
+            "unitAbbreviation": "",
+            "portionInGrams": 140.0
+        }
+    ],
+    "attributes": [
+        "vegetarian",
+        "vegan",
+        "lactoseIntolerant",
+        "nutFree",
+        "soyFree",
+        "eggFree",
+        "halal",
+        "kosher",
+        "grains"
+    ],
+    "annotations": [
+        "foundation"
+    ],
+    "sources": [
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Bulgur, dry, raw via Foundation Foods. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/2710820",
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Bulgur, dry via SR Legacy (household portion weights). USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/170688"
+    ]
+}

@@ -1,0 +1,131 @@
+{
+    "name": "Buckwheat",
+    "nutrients": [
+        {
+            "name": "calories",
+            "unit": "kcal",
+            "amountPer100g": 331.6005206
+        },
+        {
+            "name": "water",
+            "unit": "g",
+            "amountPer100g": 12.95
+        },
+        {
+            "name": "protein",
+            "unit": "g",
+            "amountPer100g": 11.06534
+        },
+        {
+            "name": "fat",
+            "unit": "g",
+            "amountPer100g": 3.039
+        },
+        {
+            "name": "carbohydrates",
+            "unit": "g",
+            "amountPer100g": 71.13066
+        },
+        {
+            "name": "fiber",
+            "unit": "g",
+            "amountPer100g": 4.046
+        },
+        {
+            "name": "calcium",
+            "unit": "mg",
+            "amountPer100g": 13.64
+        },
+        {
+            "name": "iron",
+            "unit": "mg",
+            "amountPer100g": 2.444
+        },
+        {
+            "name": "magnesium",
+            "unit": "mg",
+            "amountPer100g": 203.0
+        },
+        {
+            "name": "phosphorus",
+            "unit": "mg",
+            "amountPer100g": 373.7
+        },
+        {
+            "name": "potassium",
+            "unit": "mg",
+            "amountPer100g": 414.5
+        },
+        {
+            "name": "sodium",
+            "unit": "mg",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "zinc",
+            "unit": "mg",
+            "amountPer100g": 2.236
+        },
+        {
+            "name": "copper",
+            "unit": "mg",
+            "amountPer100g": 0.4764
+        },
+        {
+            "name": "selenium",
+            "unit": "µg",
+            "amountPer100g": 13.6
+        },
+        {
+            "name": "thiamin",
+            "unit": "mg",
+            "amountPer100g": 0.5388
+        },
+        {
+            "name": "riboflavin",
+            "unit": "mg",
+            "amountPer100g": 0.1775
+        },
+        {
+            "name": "niacin",
+            "unit": "mg",
+            "amountPer100g": 5.366
+        },
+        {
+            "name": "vitaminB6",
+            "unit": "mg",
+            "amountPer100g": 0.2776
+        }
+    ],
+    "unitOptions": [
+        {
+            "unitFullName": "gram",
+            "unitAbbreviation": "g",
+            "portionInGrams": 1.0
+        },
+        {
+            "unitFullName": "cup",
+            "unitAbbreviation": "",
+            "portionInGrams": 170.0
+        }
+    ],
+    "attributes": [
+        "vegetarian",
+        "vegan",
+        "glutenFree",
+        "lactoseIntolerant",
+        "nutFree",
+        "soyFree",
+        "eggFree",
+        "halal",
+        "kosher",
+        "grains"
+    ],
+    "annotations": [
+        "foundation"
+    ],
+    "sources": [
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Buckwheat, whole grain via Foundation Foods. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/2512378",
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Buckwheat via SR Legacy (household portion weights). USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/170286"
+    ]
+}

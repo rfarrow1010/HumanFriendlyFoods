@@ -4,162 +4,87 @@
         {
             "name": "calories",
             "unit": "kcal",
-            "amountPer100g": 144.0
+            "amountPer100g": 151.855
         },
         {
             "name": "water",
             "unit": "g",
-            "amountPer100g": 73.38
+            "amountPer100g": 70.91
         },
         {
             "name": "protein",
             "unit": "g",
-            "amountPer100g": 19.66
+            "amountPer100g": 19.2375
         },
         {
             "name": "fat",
             "unit": "g",
-            "amountPer100g": 6.65
+            "amountPer100g": 8.123
         },
         {
             "name": "carbohydrates",
             "unit": "g",
-            "amountPer100g": 0.0
-        },
-        {
-            "name": "fiber",
-            "unit": "g",
-            "amountPer100g": 0.0
-        },
-        {
-            "name": "sugar",
-            "unit": "g",
-            "amountPer100g": 0.0
+            "amountPer100g": 0.4495
         },
         {
             "name": "calcium",
             "unit": "mg",
-            "amountPer100g": 5.0
+            "amountPer100g": 3.623
         },
         {
             "name": "iron",
             "unit": "mg",
-            "amountPer100g": 0.38
+            "amountPer100g": 0.09617
         },
         {
             "name": "magnesium",
             "unit": "mg",
-            "amountPer100g": 29.0
+            "amountPer100g": 26.68
         },
         {
             "name": "phosphorus",
             "unit": "mg",
-            "amountPer100g": 255.0
+            "amountPer100g": 234.9
         },
         {
             "name": "potassium",
             "unit": "mg",
-            "amountPer100g": 418.0
+            "amountPer100g": 414.1
         },
         {
             "name": "sodium",
             "unit": "mg",
-            "amountPer100g": 81.0
+            "amountPer100g": 56.87
         },
         {
             "name": "zinc",
             "unit": "mg",
-            "amountPer100g": 0.66
+            "amountPer100g": 0.5407
         },
         {
             "name": "copper",
             "unit": "mg",
-            "amountPer100g": 0.039
+            "amountPer100g": 0.02042
         },
         {
             "name": "selenium",
             "unit": "µg",
-            "amountPer100g": 57.4
-        },
-        {
-            "name": "vitaminC",
-            "unit": "mg",
-            "amountPer100g": 0.0
-        },
-        {
-            "name": "thiamin",
-            "unit": "mg",
-            "amountPer100g": 0.075
-        },
-        {
-            "name": "riboflavin",
-            "unit": "mg",
-            "amountPer100g": 0.053
-        },
-        {
-            "name": "niacin",
-            "unit": "mg",
-            "amountPer100g": 7.76
-        },
-        {
-            "name": "pantothenicAcid",
-            "unit": "mg",
-            "amountPer100g": 0.35
-        },
-        {
-            "name": "vitaminB6",
-            "unit": "mg",
-            "amountPer100g": 0.543
-        },
-        {
-            "name": "folate",
-            "unit": "µg",
-            "amountPer100g": 2.0
-        },
-        {
-            "name": "choline",
-            "unit": "mg",
-            "amountPer100g": 65.0
+            "amountPer100g": 60.69
         },
         {
             "name": "vitaminB12",
             "unit": "µg",
-            "amountPer100g": 1.7
-        },
-        {
-            "name": "vitaminA",
-            "unit": "µg",
-            "amountPer100g": 36.0
-        },
-        {
-            "name": "vitaminE",
-            "unit": "mg",
-            "amountPer100g": 2.02
-        },
-        {
-            "name": "vitaminD",
-            "unit": "µg",
-            "amountPer100g": 13.9
-        },
-        {
-            "name": "vitaminK",
-            "unit": "µg",
-            "amountPer100g": 0.1
+            "amountPer100g": 0.87
         },
         {
             "name": "saturatedFat",
             "unit": "g",
-            "amountPer100g": 1.614
+            "amountPer100g": 1.697
         },
         {
             "name": "transFat",
             "unit": "g",
-            "amountPer100g": 0.047
-        },
-        {
-            "name": "alphaLinolenicAcid",
-            "unit": "g",
-            "amountPer100g": 0.027
+            "amountPer100g": 0.012
         }
     ],
     "unitOptions": [
@@ -184,9 +109,10 @@
         "protein"
     ],
     "annotations": [
-        "srLegacy"
+        "foundation"
     ],
     "sources": [
-        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-21). Fish, swordfish, raw via SR Legacy. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/173703"
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Swordfish, frozen, wild caught via Foundation Foods. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/2747672",
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Fish, swordfish, raw via SR Legacy (household portion weights). USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/173703"
     ]
 }

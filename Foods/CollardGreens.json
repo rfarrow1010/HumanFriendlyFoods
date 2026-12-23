@@ -1,0 +1,116 @@
+{
+    "name": "Collard greens",
+    "nutrients": [
+        {
+            "name": "calories",
+            "unit": "kcal",
+            "amountPer100g": 38.7580825
+        },
+        {
+            "name": "water",
+            "unit": "g",
+            "amountPer100g": 87.51
+        },
+        {
+            "name": "protein",
+            "unit": "g",
+            "amountPer100g": 2.96875
+        },
+        {
+            "name": "fat",
+            "unit": "g",
+            "amountPer100g": 0.77
+        },
+        {
+            "name": "carbohydrates",
+            "unit": "g",
+            "amountPer100g": 7.02225
+        },
+        {
+            "name": "fiber",
+            "unit": "g",
+            "amountPer100g": 3.816
+        },
+        {
+            "name": "calcium",
+            "unit": "mg",
+            "amountPer100g": 276.4
+        },
+        {
+            "name": "iron",
+            "unit": "mg",
+            "amountPer100g": 0.7505
+        },
+        {
+            "name": "magnesium",
+            "unit": "mg",
+            "amountPer100g": 49.51
+        },
+        {
+            "name": "phosphorus",
+            "unit": "mg",
+            "amountPer100g": 45.01
+        },
+        {
+            "name": "potassium",
+            "unit": "mg",
+            "amountPer100g": 409.8
+        },
+        {
+            "name": "sodium",
+            "unit": "mg",
+            "amountPer100g": 18.41
+        },
+        {
+            "name": "zinc",
+            "unit": "mg",
+            "amountPer100g": 0.4594
+        },
+        {
+            "name": "copper",
+            "unit": "mg",
+            "amountPer100g": 0.1112
+        },
+        {
+            "name": "vitaminC",
+            "unit": "mg",
+            "amountPer100g": 89.4
+        },
+        {
+            "name": "folate",
+            "unit": "µg",
+            "amountPer100g": 168.0
+        }
+    ],
+    "unitOptions": [
+        {
+            "unitFullName": "gram",
+            "unitAbbreviation": "g",
+            "portionInGrams": 1.0
+        },
+        {
+            "unitFullName": "cup, chopped",
+            "unitAbbreviation": "",
+            "portionInGrams": 36.0
+        }
+    ],
+    "attributes": [
+        "vegetarian",
+        "vegan",
+        "glutenFree",
+        "lactoseIntolerant",
+        "nutFree",
+        "soyFree",
+        "eggFree",
+        "halal",
+        "kosher",
+        "vegetables"
+    ],
+    "annotations": [
+        "foundation"
+    ],
+    "sources": [
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Collards, raw via Foundation Foods. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/2685574",
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Collards, raw via SR Legacy (household portion weights). USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/170406"
+    ]
+}

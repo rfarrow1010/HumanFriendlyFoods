@@ -1,0 +1,121 @@
+{
+    "name": "Wild rice",
+    "nutrients": [
+        {
+            "name": "calories",
+            "unit": "kcal",
+            "amountPer100g": 358.55263
+        },
+        {
+            "name": "water",
+            "unit": "g",
+            "amountPer100g": 8.428
+        },
+        {
+            "name": "protein",
+            "unit": "g",
+            "amountPer100g": 12.7875
+        },
+        {
+            "name": "fat",
+            "unit": "g",
+            "amountPer100g": 1.704
+        },
+        {
+            "name": "carbohydrates",
+            "unit": "g",
+            "amountPer100g": 75.6695
+        },
+        {
+            "name": "fiber",
+            "unit": "g",
+            "amountPer100g": 4.26
+        },
+        {
+            "name": "calcium",
+            "unit": "mg",
+            "amountPer100g": 7.973
+        },
+        {
+            "name": "iron",
+            "unit": "mg",
+            "amountPer100g": 1.53
+        },
+        {
+            "name": "magnesium",
+            "unit": "mg",
+            "amountPer100g": 108.5
+        },
+        {
+            "name": "phosphorus",
+            "unit": "mg",
+            "amountPer100g": 354.9
+        },
+        {
+            "name": "potassium",
+            "unit": "mg",
+            "amountPer100g": 298.8
+        },
+        {
+            "name": "sodium",
+            "unit": "mg",
+            "amountPer100g": 1.014
+        },
+        {
+            "name": "zinc",
+            "unit": "mg",
+            "amountPer100g": 5.845
+        },
+        {
+            "name": "copper",
+            "unit": "mg",
+            "amountPer100g": 0.487
+        },
+        {
+            "name": "thiamin",
+            "unit": "mg",
+            "amountPer100g": 0.3388
+        },
+        {
+            "name": "niacin",
+            "unit": "mg",
+            "amountPer100g": 6.914
+        },
+        {
+            "name": "vitaminB6",
+            "unit": "mg",
+            "amountPer100g": 0.3934
+        }
+    ],
+    "unitOptions": [
+        {
+            "unitFullName": "gram",
+            "unitAbbreviation": "g",
+            "portionInGrams": 1.0
+        },
+        {
+            "unitFullName": "cup",
+            "unitAbbreviation": "",
+            "portionInGrams": 160.0
+        }
+    ],
+    "attributes": [
+        "vegetarian",
+        "vegan",
+        "glutenFree",
+        "lactoseIntolerant",
+        "nutFree",
+        "soyFree",
+        "eggFree",
+        "halal",
+        "kosher",
+        "grains"
+    ],
+    "annotations": [
+        "foundation"
+    ],
+    "sources": [
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Wild rice, dry, raw via Foundation Foods. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/2710821",
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Wild rice, raw via SR Legacy (household portion weights). USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/169726"
+    ]
+}

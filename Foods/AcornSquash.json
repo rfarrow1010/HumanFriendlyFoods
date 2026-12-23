@@ -1,0 +1,121 @@
+{
+    "name": "Acorn squash",
+    "nutrients": [
+        {
+            "name": "calories",
+            "unit": "kcal",
+            "amountPer100g": 41.991125
+        },
+        {
+            "name": "water",
+            "unit": "g",
+            "amountPer100g": 87.22
+        },
+        {
+            "name": "protein",
+            "unit": "g",
+            "amountPer100g": 1.25
+        },
+        {
+            "name": "fat",
+            "unit": "g",
+            "amountPer100g": 0.1825
+        },
+        {
+            "name": "carbohydrates",
+            "unit": "g",
+            "amountPer100g": 10.48
+        },
+        {
+            "name": "fiber",
+            "unit": "g",
+            "amountPer100g": 2.635
+        },
+        {
+            "name": "calcium",
+            "unit": "mg",
+            "amountPer100g": 24.82
+        },
+        {
+            "name": "iron",
+            "unit": "mg",
+            "amountPer100g": 0.3078
+        },
+        {
+            "name": "magnesium",
+            "unit": "mg",
+            "amountPer100g": 23.75
+        },
+        {
+            "name": "phosphorus",
+            "unit": "mg",
+            "amountPer100g": 42.04
+        },
+        {
+            "name": "potassium",
+            "unit": "mg",
+            "amountPer100g": 332.1
+        },
+        {
+            "name": "sodium",
+            "unit": "mg",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "zinc",
+            "unit": "mg",
+            "amountPer100g": 0.2935
+        },
+        {
+            "name": "copper",
+            "unit": "mg",
+            "amountPer100g": 0.08685
+        },
+        {
+            "name": "vitaminC",
+            "unit": "mg",
+            "amountPer100g": 7.0
+        },
+        {
+            "name": "folate",
+            "unit": "µg",
+            "amountPer100g": 50.0
+        }
+    ],
+    "unitOptions": [
+        {
+            "unitFullName": "gram",
+            "unitAbbreviation": "g",
+            "portionInGrams": 1.0
+        },
+        {
+            "unitFullName": "cup, cubes",
+            "unitAbbreviation": "",
+            "portionInGrams": 140.0
+        },
+        {
+            "unitFullName": "squash",
+            "unitAbbreviation": "",
+            "portionInGrams": 431.0
+        }
+    ],
+    "attributes": [
+        "vegetarian",
+        "vegan",
+        "glutenFree",
+        "lactoseIntolerant",
+        "nutFree",
+        "soyFree",
+        "eggFree",
+        "halal",
+        "kosher",
+        "vegetables"
+    ],
+    "annotations": [
+        "foundation"
+    ],
+    "sources": [
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Squash, winter, acorn, raw via Foundation Foods. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/2685571",
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Squash, winter, acorn, raw via SR Legacy (household portion weights). USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/168472"
+    ]
+}

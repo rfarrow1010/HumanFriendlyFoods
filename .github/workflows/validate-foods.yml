@@ -6,6 +6,11 @@ on:
       - 'Foods/**'
       - 'Scripts/validate_food_data.py'
       - 'Scripts/test_salmon_vinegar.py'
+      - 'Scripts/test_meat_variants.py'
+      - 'Scripts/import_meat_variants.py'
+      - 'Scripts/test_foundation_coverage.py'
+      - 'Scripts/import_foundation_coverage.py'
+      - 'Scripts/test_validate_food_data.py'
       - 'Scripts/test_ingredient_coverage.py'
       - 'Scripts/import_ingredient_coverage.py'
       - 'Scripts/compile_json.py'
@@ -17,6 +22,11 @@ on:
       - 'Foods/**'
       - 'Scripts/validate_food_data.py'
       - 'Scripts/test_salmon_vinegar.py'
+      - 'Scripts/test_meat_variants.py'
+      - 'Scripts/import_meat_variants.py'
+      - 'Scripts/test_foundation_coverage.py'
+      - 'Scripts/import_foundation_coverage.py'
+      - 'Scripts/test_validate_food_data.py'
       - 'Scripts/test_ingredient_coverage.py'
       - 'Scripts/import_ingredient_coverage.py'
       - 'Scripts/compile_json.py'
@@ -35,43 +45,27 @@ jobs:
       with:
         python-version: '3.11'
     
-    - name: Run scoped salmon and vinegar regression tests
-      run: python3 Scripts/test_salmon_vinegar.py
-
-    - name: Run scoped ingredient coverage regression tests
-      run: python3 Scripts/test_ingredient_coverage.py
+    - name: Run food data regression tests
+      run: |
+        cd Scripts
+        python3 test_validate_food_data.py
+        python3 test_salmon_vinegar.py
+        python3 test_meat_variants.py
+        python3 test_ingredient_coverage.py
+        python3 test_foundation_coverage.py
 
     - name: Run food database validation
-      id: validate
-      run: |
-        python3 Scripts/validate_food_data.py --export validation-issues.json
-        
-        # Check if there are any critical issues
-        MISSING_REQUIRED_MACROS=$(python3 -c "import json; data=json.load(open('validation-issues.json')); print(len(data.get('missing_required_macros', [])))")
-        MISSING_UNITS=$(python3 -c "import json; data=json.load(open('validation-issues.json')); print(len(data['missing_units']))")
-        HIGH_ZEROS=$(python3 -c "import json; data=json.load(open('validation-issues.json')); print(len(data['high_zero_percentage']))")
-        ZERO_MACROS=$(python3 -c "import json; data=json.load(open('validation-issues.json')); print(len(data['zero_macros']))")
-        
-        echo "missing_required_macros=$MISSING_REQUIRED_MACROS" >> $GITHUB_OUTPUT
-        echo "missing_units=$MISSING_UNITS" >> $GITHUB_OUTPUT
-        echo "high_zeros=$HIGH_ZEROS" >> $GITHUB_OUTPUT
-        echo "zero_macros=$ZERO_MACROS" >> $GITHUB_OUTPUT
-        
-        # Fail if any issues found
-        if [ "$MISSING_REQUIRED_MACROS" -gt 0 ] || [ "$MISSING_UNITS" -gt 0 ] || [ "$HIGH_ZEROS" -gt 0 ] || [ "$ZERO_MACROS" -gt 0 ]; then
-          echo "::error::Food database validation failed with issues"
-          exit 1
-        fi
-    
+      run: python3 Scripts/validate_food_data.py --export validation-issues.json
+
     - name: Upload validation results
-      if: failure()
+      if: failure() && hashFiles('validation-issues.json') != ''
       uses: actions/upload-artifact@v4
       with:
         name: validation-issues
         path: validation-issues.json
     
     - name: Comment validation results on PR
-      if: failure() && github.event_name == 'pull_request'
+      if: failure() && github.event_name == 'pull_request' && hashFiles('validation-issues.json') != ''
       uses: actions/github-script@v7
       with:
         script: |
@@ -79,54 +73,27 @@ jobs:
           const issues = JSON.parse(fs.readFileSync('validation-issues.json', 'utf8'));
           
           let comment = '## 🔍 Food Database Validation Failed\n\n';
-          
-          // CRITICAL: Missing required macros (blocks merge)
-          if (issues.missing_required_macros && issues.missing_required_macros.length > 0) {
-            comment += `### 🚫 CRITICAL: Missing Required Macros (${issues.missing_required_macros.length} files)\n\n`;
-            comment += '**These foods are MISSING required macronutrients and MUST be fixed before merge!**\n\n';
-            comment += 'Required macros: `calories`, `protein`, `fat`, `carbohydrates`\n\n';
-            issues.missing_required_macros.slice(0, 10).forEach(item => {
-              comment += `- **${item.name}** (\`${item.file}\`)\n`;
-              comment += `  - Missing/Zero: ${item.missing_macros.join(', ')}\n`;
+          const titles = {
+            unreadable: 'Unreadable files',
+            missing_required_macros: 'Missing or zero required macros',
+            missing_units: 'Missing nutrient units',
+            negative_values: 'Negative nutrient values',
+            invalid_units: 'Invalid unit options',
+            energy_inconsistency: 'Energy inconsistent with macronutrients',
+          };
+          for (const [key, title] of Object.entries(titles)) {
+            const items = issues[key] || [];
+            if (items.length === 0) continue;
+            comment += `### 🚫 ${title} (${items.length} files)\n\n`;
+            items.slice(0, 10).forEach(item => {
+              const details = item.missing_macros || item.issues || [];
+              comment += `- **${item.name}** (\`${item.file}\`): ${details.join('; ')}\n`;
             });
-            if (issues.missing_required_macros.length > 10) {
-              comment += `\n... and ${issues.missing_required_macros.length - 10} more\n`;
+            if (items.length > 10) {
+              comment += `\n... and ${items.length - 10} more\n`;
             }
             comment += '\n';
           }
-          
-          if (issues.missing_units.length > 0) {
-            comment += `### ⚠️ Missing Units (${issues.missing_units.length} files)\n\n`;
-            issues.missing_units.forEach(item => {
-              comment += `- **${item.name}** (\`${item.file}\`)\n`;
-              item.issues.forEach(issue => {
-                comment += `  ${issue}\n`;
-              });
-            });
-            comment += '\n';
-          }
-          
-          if (issues.high_zero_percentage.length > 0) {
-            comment += `### ⚠️ High Zero Percentage (${issues.high_zero_percentage.length} files)\n\n`;
-            issues.high_zero_percentage.slice(0, 10).forEach(item => {
-              comment += `- **${item.name}** (\`${item.file}\`): ${item.zero_count}/${item.total_count} nutrients are zero (${item.percentage}%)\n`;
-            });
-            if (issues.high_zero_percentage.length > 10) {
-              comment += `\n... and ${issues.high_zero_percentage.length - 10} more\n`;
-            }
-            comment += '\n';
-          }
-          
-          if (issues.zero_macros.length > 0) {
-            comment += `### ⚠️ Zero Macronutrients (${issues.zero_macros.length} files)\n\n`;
-            issues.zero_macros.slice(0, 10).forEach(item => {
-              comment += `- **${item.name}** (\`${item.file}\`): Zero values for ${item.zero_nutrients.join(', ')}\n`;
-            });
-            if (issues.zero_macros.length > 10) {
-              comment += `\n... and ${issues.zero_macros.length - 10} more\n`;
-            }
-          }
-          
           comment += '\n---\n';
           comment += 'Please fix these issues before merging. Run `python3 Scripts/validate_food_data.py` locally to see the full report.';
           

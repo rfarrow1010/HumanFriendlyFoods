@@ -82,11 +82,6 @@
             "amountPer100g": 0.0
         },
         {
-            "name": "fluoride",
-            "unit": "µg",
-            "amountPer100g": 0.0
-        },
-        {
             "name": "vitaminC",
             "unit": "mg",
             "amountPer100g": 10.9
@@ -97,19 +92,9 @@
             "amountPer100g": 0.07375
         },
         {
-            "name": "riboflavin",
-            "unit": "mg",
-            "amountPer100g": 0.0
-        },
-        {
             "name": "niacin",
             "unit": "mg",
             "amountPer100g": 1.501
-        },
-        {
-            "name": "pantothenicAcid",
-            "unit": "mg",
-            "amountPer100g": 0.0
         },
         {
             "name": "vitaminB6",
@@ -117,54 +102,9 @@
             "amountPer100g": 0.1573
         },
         {
-            "name": "folate",
-            "unit": "µg",
-            "amountPer100g": 0.0
-        },
-        {
-            "name": "choline",
-            "unit": "mg",
-            "amountPer100g": 0.0
-        },
-        {
-            "name": "vitaminB12",
-            "unit": "µg",
-            "amountPer100g": 0.0
-        },
-        {
-            "name": "vitaminA",
-            "unit": "µg",
-            "amountPer100g": 0.0
-        },
-        {
-            "name": "vitaminE",
-            "unit": "mg",
-            "amountPer100g": 0.0
-        },
-        {
-            "name": "vitaminD",
-            "unit": "µg",
-            "amountPer100g": 0.0
-        },
-        {
             "name": "vitaminK",
             "unit": "µg",
             "amountPer100g": 1.5
-        },
-        {
-            "name": "saturatedFat",
-            "unit": "g",
-            "amountPer100g": 0.0
-        },
-        {
-            "name": "transFat",
-            "unit": "g",
-            "amountPer100g": 0.0
-        },
-        {
-            "name": "alphaLinolenicAcid",
-            "unit": "g",
-            "amountPer100g": 0.0
         }
     ],
     "unitOptions": [

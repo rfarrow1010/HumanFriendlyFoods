@@ -1,0 +1,91 @@
+{
+    "name": "Pork belly",
+    "nutrients": [
+        {
+            "name": "calories",
+            "unit": "kcal",
+            "amountPer100g": 385.36225
+        },
+        {
+            "name": "water",
+            "unit": "g",
+            "amountPer100g": 49.02
+        },
+        {
+            "name": "protein",
+            "unit": "g",
+            "amountPer100g": 15.2
+        },
+        {
+            "name": "fat",
+            "unit": "g",
+            "amountPer100g": 35.83
+        },
+        {
+            "name": "carbohydrates",
+            "unit": "g",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "calcium",
+            "unit": "mg",
+            "amountPer100g": 4.205
+        },
+        {
+            "name": "iron",
+            "unit": "mg",
+            "amountPer100g": 0.3817
+        },
+        {
+            "name": "magnesium",
+            "unit": "mg",
+            "amountPer100g": 12.18
+        },
+        {
+            "name": "phosphorus",
+            "unit": "mg",
+            "amountPer100g": 113.9
+        },
+        {
+            "name": "potassium",
+            "unit": "mg",
+            "amountPer100g": 207.9
+        },
+        {
+            "name": "sodium",
+            "unit": "mg",
+            "amountPer100g": 49.7
+        },
+        {
+            "name": "zinc",
+            "unit": "mg",
+            "amountPer100g": 1.067
+        },
+        {
+            "name": "copper",
+            "unit": "mg",
+            "amountPer100g": 0.0331
+        }
+    ],
+    "unitOptions": [
+        {
+            "unitFullName": "gram",
+            "unitAbbreviation": "g",
+            "portionInGrams": 1.0
+        }
+    ],
+    "attributes": [
+        "glutenFree",
+        "lactoseIntolerant",
+        "nutFree",
+        "soyFree",
+        "eggFree",
+        "protein"
+    ],
+    "annotations": [
+        "foundation"
+    ],
+    "sources": [
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Pork, belly, with skin, raw via Foundation Foods. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/2727576"
+    ]
+}

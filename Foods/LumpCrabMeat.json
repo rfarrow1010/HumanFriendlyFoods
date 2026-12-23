@@ -1,0 +1,102 @@
+{
+    "name": "Lump crab meat",
+    "nutrients": [
+        {
+            "name": "calories",
+            "unit": "kcal",
+            "amountPer100g": 86.021115
+        },
+        {
+            "name": "water",
+            "unit": "g",
+            "amountPer100g": 78.88
+        },
+        {
+            "name": "protein",
+            "unit": "g",
+            "amountPer100g": 18.65
+        },
+        {
+            "name": "fat",
+            "unit": "g",
+            "amountPer100g": 0.8075
+        },
+        {
+            "name": "carbohydrates",
+            "unit": "g",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "calcium",
+            "unit": "mg",
+            "amountPer100g": 110.9
+        },
+        {
+            "name": "iron",
+            "unit": "mg",
+            "amountPer100g": 0.6319
+        },
+        {
+            "name": "magnesium",
+            "unit": "mg",
+            "amountPer100g": 43.08
+        },
+        {
+            "name": "phosphorus",
+            "unit": "mg",
+            "amountPer100g": 278.5
+        },
+        {
+            "name": "potassium",
+            "unit": "mg",
+            "amountPer100g": 234.8
+        },
+        {
+            "name": "sodium",
+            "unit": "mg",
+            "amountPer100g": 331.3
+        },
+        {
+            "name": "zinc",
+            "unit": "mg",
+            "amountPer100g": 3.478
+        },
+        {
+            "name": "copper",
+            "unit": "mg",
+            "amountPer100g": 1.088
+        },
+        {
+            "name": "selenium",
+            "unit": "µg",
+            "amountPer100g": 45.79
+        },
+        {
+            "name": "vitaminB12",
+            "unit": "µg",
+            "amountPer100g": 3.116
+        }
+    ],
+    "unitOptions": [
+        {
+            "unitFullName": "gram",
+            "unitAbbreviation": "g",
+            "portionInGrams": 1.0
+        }
+    ],
+    "attributes": [
+        "glutenFree",
+        "lactoseIntolerant",
+        "nutFree",
+        "soyFree",
+        "eggFree",
+        "halal",
+        "protein"
+    ],
+    "annotations": [
+        "foundation"
+    ],
+    "sources": [
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Crustaceans, crab, blue swimming, lump, pasteurized, refrigerated via Foundation Foods. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/2684446"
+    ]
+}

@@ -1,4 +1,4 @@
-"""Scoped regression gates for the v39 ingredient-coverage additions and corrections."""
+"""Scoped regression gates for SR Legacy ingredient coverage and Foundation energy corrections."""
 
 import json
 import re
@@ -90,15 +90,15 @@ class IngredientCoverageTests(unittest.TestCase):
 
     def test_import_matches_archives_when_supplied(self):
         if not hasattr(self, "archives"):
-            self.skipTest("USDA SR Legacy and Foundation CSV archives not supplied")
-        sr_legacy, foundation = self.archives
+            self.skipTest("USDA SR Legacy archive and FDC API snapshot not supplied")
+        sr_legacy, snapshot = self.archives
         for filename, food in generate(sr_legacy, FOODS_DIR).items():
             self.assertEqual(food, self.foods[filename])
-        for filename, food in corrected_existing(FOODS_DIR, foundation_energy(foundation)).items():
+        for filename, food in corrected_existing(FOODS_DIR, foundation_energy(snapshot)).items():
             self.assertEqual(food, self.foods[filename])
 
 
 if __name__ == "__main__":
-    if len(sys.argv) > 2 and sys.argv[1].endswith(".zip") and sys.argv[2].endswith(".zip"):
+    if len(sys.argv) > 2 and sys.argv[1].endswith(".zip") and sys.argv[2].endswith(".json"):
         IngredientCoverageTests.archives = (Path(sys.argv.pop(1)), Path(sys.argv.pop(1)))
     unittest.main()

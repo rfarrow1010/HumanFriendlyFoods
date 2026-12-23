@@ -1,0 +1,114 @@
+{
+    "name": "Provolone cheese",
+    "nutrients": [
+        {
+            "name": "calories",
+            "unit": "kcal",
+            "amountPer100g": 356.900072
+        },
+        {
+            "name": "water",
+            "unit": "g",
+            "amountPer100g": 42.34
+        },
+        {
+            "name": "protein",
+            "unit": "g",
+            "amountPer100g": 23.45288
+        },
+        {
+            "name": "fat",
+            "unit": "g",
+            "amountPer100g": 28.13
+        },
+        {
+            "name": "carbohydrates",
+            "unit": "g",
+            "amountPer100g": 2.45312
+        },
+        {
+            "name": "calcium",
+            "unit": "mg",
+            "amountPer100g": 748.8
+        },
+        {
+            "name": "iron",
+            "unit": "mg",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "magnesium",
+            "unit": "mg",
+            "amountPer100g": 29.5
+        },
+        {
+            "name": "phosphorus",
+            "unit": "mg",
+            "amountPer100g": 494.1
+        },
+        {
+            "name": "potassium",
+            "unit": "mg",
+            "amountPer100g": 94.84
+        },
+        {
+            "name": "sodium",
+            "unit": "mg",
+            "amountPer100g": 600.9
+        },
+        {
+            "name": "zinc",
+            "unit": "mg",
+            "amountPer100g": 3.89
+        },
+        {
+            "name": "copper",
+            "unit": "mg",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "vitaminD",
+            "unit": "µg",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "saturatedFat",
+            "unit": "g",
+            "amountPer100g": 16.24
+        }
+    ],
+    "unitOptions": [
+        {
+            "unitFullName": "gram",
+            "unitAbbreviation": "g",
+            "portionInGrams": 1.0
+        },
+        {
+            "unitFullName": "cup, diced",
+            "unitAbbreviation": "",
+            "portionInGrams": 132.0
+        },
+        {
+            "unitFullName": "slice",
+            "unitAbbreviation": "",
+            "portionInGrams": 28.0
+        }
+    ],
+    "attributes": [
+        "vegetarian",
+        "glutenFree",
+        "nutFree",
+        "soyFree",
+        "eggFree",
+        "halal",
+        "kosher",
+        "dairy"
+    ],
+    "annotations": [
+        "foundation"
+    ],
+    "sources": [
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Cheese, provolone, sliced via Foundation Foods. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/2647440",
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Cheese, provolone via SR Legacy (household portion weights). USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/170850"
+    ]
+}

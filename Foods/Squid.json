@@ -1,0 +1,112 @@
+{
+    "name": "Squid",
+    "nutrients": [
+        {
+            "name": "calories",
+            "unit": "kcal",
+            "amountPer100g": 43.9108
+        },
+        {
+            "name": "water",
+            "unit": "g",
+            "amountPer100g": 88.91
+        },
+        {
+            "name": "protein",
+            "unit": "g",
+            "amountPer100g": 8.80625
+        },
+        {
+            "name": "fat",
+            "unit": "g",
+            "amountPer100g": 0.5508
+        },
+        {
+            "name": "carbohydrates",
+            "unit": "g",
+            "amountPer100g": 0.93215
+        },
+        {
+            "name": "calcium",
+            "unit": "mg",
+            "amountPer100g": 10.56
+        },
+        {
+            "name": "iron",
+            "unit": "mg",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "magnesium",
+            "unit": "mg",
+            "amountPer100g": 10.52
+        },
+        {
+            "name": "phosphorus",
+            "unit": "mg",
+            "amountPer100g": 63.76
+        },
+        {
+            "name": "potassium",
+            "unit": "mg",
+            "amountPer100g": 9.483
+        },
+        {
+            "name": "sodium",
+            "unit": "mg",
+            "amountPer100g": 271.9
+        },
+        {
+            "name": "zinc",
+            "unit": "mg",
+            "amountPer100g": 0.5268
+        },
+        {
+            "name": "copper",
+            "unit": "mg",
+            "amountPer100g": 0.07701
+        },
+        {
+            "name": "selenium",
+            "unit": "µg",
+            "amountPer100g": 20.9
+        },
+        {
+            "name": "vitaminB12",
+            "unit": "µg",
+            "amountPer100g": 1.125
+        },
+        {
+            "name": "saturatedFat",
+            "unit": "g",
+            "amountPer100g": 0.223
+        },
+        {
+            "name": "transFat",
+            "unit": "g",
+            "amountPer100g": 0.0
+        }
+    ],
+    "unitOptions": [
+        {
+            "unitFullName": "gram",
+            "unitAbbreviation": "g",
+            "portionInGrams": 1.0
+        }
+    ],
+    "attributes": [
+        "glutenFree",
+        "lactoseIntolerant",
+        "nutFree",
+        "soyFree",
+        "eggFree",
+        "halal",
+        "protein"
+    ],
+    "annotations": [
+        "foundation"
+    ],
+    "sources": [
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Squid (calamari), frozen, tubes only via Foundation Foods. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/2747671"
+    ]
+}

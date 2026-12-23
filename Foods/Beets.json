@@ -1,0 +1,126 @@
+{
+    "name": "Beets",
+    "nutrients": [
+        {
+            "name": "calories",
+            "unit": "kcal",
+            "amountPer100g": 40.965255
+        },
+        {
+            "name": "water",
+            "unit": "g",
+            "amountPer100g": 88.16
+        },
+        {
+            "name": "protein",
+            "unit": "g",
+            "amountPer100g": 1.6875
+        },
+        {
+            "name": "fat",
+            "unit": "g",
+            "amountPer100g": 0.3025
+        },
+        {
+            "name": "carbohydrates",
+            "unit": "g",
+            "amountPer100g": 8.787
+        },
+        {
+            "name": "fiber",
+            "unit": "g",
+            "amountPer100g": 3.119
+        },
+        {
+            "name": "sugar",
+            "unit": "g",
+            "amountPer100g": 5.1015
+        },
+        {
+            "name": "calcium",
+            "unit": "mg",
+            "amountPer100g": 13.82
+        },
+        {
+            "name": "iron",
+            "unit": "mg",
+            "amountPer100g": 0.4281
+        },
+        {
+            "name": "magnesium",
+            "unit": "mg",
+            "amountPer100g": 21.01
+        },
+        {
+            "name": "phosphorus",
+            "unit": "mg",
+            "amountPer100g": 33.65
+        },
+        {
+            "name": "potassium",
+            "unit": "mg",
+            "amountPer100g": 341.5
+        },
+        {
+            "name": "sodium",
+            "unit": "mg",
+            "amountPer100g": 111.6
+        },
+        {
+            "name": "zinc",
+            "unit": "mg",
+            "amountPer100g": 0.3104
+        },
+        {
+            "name": "copper",
+            "unit": "mg",
+            "amountPer100g": 0.1606
+        },
+        {
+            "name": "vitaminC",
+            "unit": "mg",
+            "amountPer100g": 4.6
+        },
+        {
+            "name": "folate",
+            "unit": "µg",
+            "amountPer100g": 103.0
+        }
+    ],
+    "unitOptions": [
+        {
+            "unitFullName": "gram",
+            "unitAbbreviation": "g",
+            "portionInGrams": 1.0
+        },
+        {
+            "unitFullName": "cup",
+            "unitAbbreviation": "",
+            "portionInGrams": 136.0
+        },
+        {
+            "unitFullName": "beet",
+            "unitAbbreviation": "",
+            "portionInGrams": 82.0
+        }
+    ],
+    "attributes": [
+        "vegetarian",
+        "vegan",
+        "glutenFree",
+        "lactoseIntolerant",
+        "nutFree",
+        "soyFree",
+        "eggFree",
+        "halal",
+        "kosher",
+        "vegetables"
+    ],
+    "annotations": [
+        "foundation"
+    ],
+    "sources": [
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Beets, raw via Foundation Foods. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/2685576",
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Beets, raw via SR Legacy (household portion weights). USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/169145"
+    ]
+}

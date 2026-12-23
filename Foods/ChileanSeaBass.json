@@ -1,0 +1,118 @@
+{
+    "name": "Chilean sea bass",
+    "nutrients": [
+        {
+            "name": "calories",
+            "unit": "kcal",
+            "amountPer100g": 209.3868
+        },
+        {
+            "name": "water",
+            "unit": "g",
+            "amountPer100g": 67.46
+        },
+        {
+            "name": "protein",
+            "unit": "g",
+            "amountPer100g": 14.925
+        },
+        {
+            "name": "fat",
+            "unit": "g",
+            "amountPer100g": 16.57
+        },
+        {
+            "name": "carbohydrates",
+            "unit": "g",
+            "amountPer100g": 0.1392
+        },
+        {
+            "name": "calcium",
+            "unit": "mg",
+            "amountPer100g": 6.822
+        },
+        {
+            "name": "iron",
+            "unit": "mg",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "magnesium",
+            "unit": "mg",
+            "amountPer100g": 16.64
+        },
+        {
+            "name": "phosphorus",
+            "unit": "mg",
+            "amountPer100g": 151.7
+        },
+        {
+            "name": "potassium",
+            "unit": "mg",
+            "amountPer100g": 236.4
+        },
+        {
+            "name": "sodium",
+            "unit": "mg",
+            "amountPer100g": 109.4
+        },
+        {
+            "name": "zinc",
+            "unit": "mg",
+            "amountPer100g": 0.2949
+        },
+        {
+            "name": "copper",
+            "unit": "mg",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "selenium",
+            "unit": "µg",
+            "amountPer100g": 69.37
+        },
+        {
+            "name": "vitaminB12",
+            "unit": "µg",
+            "amountPer100g": 0.5883
+        },
+        {
+            "name": "vitaminD",
+            "unit": "µg",
+            "amountPer100g": 2.1
+        },
+        {
+            "name": "saturatedFat",
+            "unit": "g",
+            "amountPer100g": 2.669
+        },
+        {
+            "name": "transFat",
+            "unit": "g",
+            "amountPer100g": 0.018
+        }
+    ],
+    "unitOptions": [
+        {
+            "unitFullName": "gram",
+            "unitAbbreviation": "g",
+            "portionInGrams": 1.0
+        }
+    ],
+    "attributes": [
+        "glutenFree",
+        "lactoseIntolerant",
+        "nutFree",
+        "soyFree",
+        "eggFree",
+        "halal",
+        "kosher",
+        "protein"
+    ],
+    "annotations": [
+        "foundation"
+    ],
+    "sources": [
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Sea bass, Chilean, frozen, wild caught via Foundation Foods. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/2747668"
+    ]
+}

@@ -16,7 +16,6 @@ EXPECTED_MACROS = {
     "173110": (152, 20.85, 7.0),
     "174699": (187, 19.46, 11.4),
     "173975": (217, 19.8, 15.21),
-    "171474": (172, 20.85, 9.25),
 }
 EXISTING_NAMES = {
     "EightyPercentGroundBeef.json": "80% lean ground beef",

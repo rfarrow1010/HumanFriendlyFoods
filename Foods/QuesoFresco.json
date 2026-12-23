@@ -1,0 +1,103 @@
+{
+    "name": "Queso fresco",
+    "nutrients": [
+        {
+            "name": "calories",
+            "unit": "kcal",
+            "amountPer100g": 297.41686
+        },
+        {
+            "name": "water",
+            "unit": "g",
+            "amountPer100g": 51.38
+        },
+        {
+            "name": "protein",
+            "unit": "g",
+            "amountPer100g": 18.8848
+        },
+        {
+            "name": "fat",
+            "unit": "g",
+            "amountPer100g": 23.36
+        },
+        {
+            "name": "carbohydrates",
+            "unit": "g",
+            "amountPer100g": 2.9572
+        },
+        {
+            "name": "calcium",
+            "unit": "mg",
+            "amountPer100g": 601.8
+        },
+        {
+            "name": "iron",
+            "unit": "mg",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "magnesium",
+            "unit": "mg",
+            "amountPer100g": 27.64
+        },
+        {
+            "name": "phosphorus",
+            "unit": "mg",
+            "amountPer100g": 389.8
+        },
+        {
+            "name": "potassium",
+            "unit": "mg",
+            "amountPer100g": 126.4
+        },
+        {
+            "name": "sodium",
+            "unit": "mg",
+            "amountPer100g": 626.5
+        },
+        {
+            "name": "zinc",
+            "unit": "mg",
+            "amountPer100g": 2.908
+        },
+        {
+            "name": "copper",
+            "unit": "mg",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "vitaminD",
+            "unit": "µg",
+            "amountPer100g": 0.0
+        },
+        {
+            "name": "saturatedFat",
+            "unit": "g",
+            "amountPer100g": 13.95
+        }
+    ],
+    "unitOptions": [
+        {
+            "unitFullName": "gram",
+            "unitAbbreviation": "g",
+            "portionInGrams": 1.0
+        }
+    ],
+    "attributes": [
+        "vegetarian",
+        "glutenFree",
+        "nutFree",
+        "soyFree",
+        "eggFree",
+        "halal",
+        "kosher",
+        "dairy"
+    ],
+    "annotations": [
+        "foundation"
+    ],
+    "sources": [
+        "U.S. Department of Agriculture, Agricultural Research Service. (2026-12-22). Cheese, queso fresco, solid via Foundation Foods. USDA FoodData Central. https://api.nal.usda.gov/fdc/v1/food/2647442"
+    ]
+}
